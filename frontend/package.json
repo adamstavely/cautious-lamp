@@ -18,7 +18,7 @@
     "tc:vendor": "scripts/vendor-trenchcoat.sh"
   },
   "dependencies": {
-    "@adamstavely/trenchcoat": "file:vendor/adamstavely-trenchcoat-0.28.5.tgz",
+    "@adamstavely/trenchcoat": "file:vendor/adamstavely-trenchcoat-0.37.0.tgz",
     "@evilmartians/harmony": "^1.4.0",
     "@opentelemetry/api": "^1.9.0",
     "@opentelemetry/exporter-logs-otlp-http": "^0.223.2",
