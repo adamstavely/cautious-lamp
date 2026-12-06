@@ -1,0 +1,13 @@
+{
+  "id": "kinetic-circle",
+  "title": "Kinetic circle",
+  "body": "An animated circle of dots with shape, color and motion controls, exported as images or video.",
+  "art": "tools/loading-spinner-generator",
+  "status": "official",
+  "upstream": {
+    "repository": "https://github.com/pixel-point/toolcraft",
+    "path": "examples/kinetic-circle",
+    "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+    "license": "MIT"
+  }
+}

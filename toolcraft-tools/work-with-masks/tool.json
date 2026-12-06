@@ -1,0 +1,13 @@
+{
+  "id": "work-with-masks",
+  "title": "Work with masks",
+  "body": "A configurable header and hero section built on image masks.",
+  "art": "tools/html-viewer",
+  "status": "official",
+  "upstream": {
+    "repository": "https://github.com/pixel-point/toolcraft",
+    "path": "examples/work-with-masks",
+    "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+    "license": "MIT"
+  }
+}

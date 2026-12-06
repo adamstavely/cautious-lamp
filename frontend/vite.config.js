@@ -1,6 +1,7 @@
 import { defineConfig, loadEnv } from 'vite';
 import vue from '@vitejs/plugin-vue';
 import { resolve } from 'path';
+import { toolcraftHosting } from './toolcraftHosting.js';
 
 /** The backend's own default port (backend/src/main.ts, PORT) */
 const BACKEND_DEFAULT_PORT = 3000;
@@ -30,6 +31,7 @@ export function devProxy(env = {}) {
 
 export default defineConfig({
   plugins: [
+    toolcraftHosting(),
     // Trench Coat's tc-* tags are web components, not Vue components
     vue({ template: { compilerOptions: { isCustomElement: (tag) => tag.startsWith('tc-') } } }),
   ],

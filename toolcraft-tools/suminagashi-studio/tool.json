@@ -1,0 +1,13 @@
+{
+  "id": "suminagashi-studio",
+  "title": "Suminagashi studio",
+  "body": "Marbled ink on paper, in the Japanese suminagashi style.",
+  "art": "tools/loupe-tool",
+  "status": "official",
+  "upstream": {
+    "repository": "https://github.com/pixel-point/toolcraft",
+    "path": "examples/suminagashi-studio",
+    "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+    "license": "MIT"
+  }
+}

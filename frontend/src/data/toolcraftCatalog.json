@@ -1,0 +1,626 @@
+{
+  "generatedBy": "toolcraft-tools/build.mjs",
+  "tools": [
+    {
+      "id": "aura-carousel",
+      "title": "Aura carousel",
+      "body": "A glowing image carousel with a light-dispersion effect, for hero sections.",
+      "art": "tools/css-animation-generator",
+      "status": "official",
+      "src": "/toolcraft/aura-carousel/",
+      "upstream": {
+        "repository": "https://github.com/pixel-point/toolcraft",
+        "path": "examples/aura-carousel",
+        "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+        "license": "MIT"
+      },
+      "credit": {
+        "name": "Toolcraft",
+        "by": "Pixel Point",
+        "url": "https://toolcraft.sh",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/pixel-point/toolcraft/blob/main/LICENSE.md",
+        "sourceUrl": "https://github.com/pixel-point/toolcraft/tree/2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4/examples/aura-carousel",
+        "example": "aura-carousel"
+      }
+    },
+    {
+      "id": "brick-mosaic",
+      "title": "Brick mosaic",
+      "body": "Turn an image into a mosaic of toy bricks, with studs, lighting and tone.",
+      "art": "tools/image-compressor",
+      "status": "official",
+      "src": "/toolcraft/brick-mosaic/",
+      "upstream": {
+        "repository": "https://github.com/pixel-point/toolcraft",
+        "path": "examples/brick-mosaic",
+        "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+        "license": "MIT"
+      },
+      "credit": {
+        "name": "Toolcraft",
+        "by": "Pixel Point",
+        "url": "https://toolcraft.sh",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/pixel-point/toolcraft/blob/main/LICENSE.md",
+        "sourceUrl": "https://github.com/pixel-point/toolcraft/tree/2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4/examples/brick-mosaic",
+        "example": "brick-mosaic"
+      }
+    },
+    {
+      "id": "dither-lab",
+      "title": "Dither lab",
+      "body": "Dither, duotone, ASCII and pixel effects for images, with texture and lens.",
+      "art": "tools/image-compressor",
+      "status": "official",
+      "src": "/toolcraft/dither-lab/",
+      "upstream": {
+        "repository": "https://github.com/pixel-point/toolcraft",
+        "path": "examples/dither-lab",
+        "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+        "license": "MIT"
+      },
+      "credit": {
+        "name": "Toolcraft",
+        "by": "Pixel Point",
+        "url": "https://toolcraft.sh",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/pixel-point/toolcraft/blob/main/LICENSE.md",
+        "sourceUrl": "https://github.com/pixel-point/toolcraft/tree/2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4/examples/dither-lab",
+        "example": "dither-lab"
+      }
+    },
+    {
+      "id": "donut-studio",
+      "title": "Donut studio",
+      "body": "Design and render 3D donuts.",
+      "art": "tools/loading-spinner-generator",
+      "status": "official",
+      "src": "/toolcraft/donut-studio/",
+      "upstream": {
+        "repository": "https://github.com/pixel-point/toolcraft",
+        "path": "examples/donut-studio",
+        "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+        "license": "MIT"
+      },
+      "credit": {
+        "name": "Toolcraft",
+        "by": "Pixel Point",
+        "url": "https://toolcraft.sh",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/pixel-point/toolcraft/blob/main/LICENSE.md",
+        "sourceUrl": "https://github.com/pixel-point/toolcraft/tree/2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4/examples/donut-studio",
+        "example": "donut-studio"
+      }
+    },
+    {
+      "id": "dot-ring-studio",
+      "title": "Dot ring studio",
+      "body": "Rings of beads that move with an audio track, exported as images or video.",
+      "art": "tools/progress-generator",
+      "status": "official",
+      "src": "/toolcraft/dot-ring-studio/",
+      "upstream": {
+        "repository": "https://github.com/pixel-point/toolcraft",
+        "path": "examples/dot-ring-studio",
+        "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+        "license": "MIT"
+      },
+      "credit": {
+        "name": "Toolcraft",
+        "by": "Pixel Point",
+        "url": "https://toolcraft.sh",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/pixel-point/toolcraft/blob/main/LICENSE.md",
+        "sourceUrl": "https://github.com/pixel-point/toolcraft/tree/2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4/examples/dot-ring-studio",
+        "example": "dot-ring-studio"
+      }
+    },
+    {
+      "id": "editorial-pattern-studio",
+      "title": "Editorial pattern studio",
+      "body": "Generate line patterns for editorial layouts from field equations and palettes.",
+      "art": "tools/spacing-scale-generator",
+      "status": "official",
+      "src": "/toolcraft/editorial-pattern-studio/",
+      "upstream": {
+        "repository": "https://github.com/pixel-point/toolcraft",
+        "path": "examples/editorial-pattern-studio",
+        "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+        "license": "MIT"
+      },
+      "credit": {
+        "name": "Toolcraft",
+        "by": "Pixel Point",
+        "url": "https://toolcraft.sh",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/pixel-point/toolcraft/blob/main/LICENSE.md",
+        "sourceUrl": "https://github.com/pixel-point/toolcraft/tree/2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4/examples/editorial-pattern-studio",
+        "example": "editorial-pattern-studio"
+      }
+    },
+    {
+      "id": "fine-details",
+      "title": "Fine details",
+      "body": "A configurable website section with a prompt box and typography, from Recraft.",
+      "art": "tools/documentation-generator",
+      "status": "official",
+      "src": "/toolcraft/fine-details/",
+      "upstream": {
+        "repository": "https://github.com/pixel-point/toolcraft",
+        "path": "examples/fine-details",
+        "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+        "license": "MIT"
+      },
+      "credit": {
+        "name": "Toolcraft",
+        "by": "Pixel Point",
+        "url": "https://toolcraft.sh",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/pixel-point/toolcraft/blob/main/LICENSE.md",
+        "sourceUrl": "https://github.com/pixel-point/toolcraft/tree/2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4/examples/fine-details",
+        "example": "fine-details"
+      }
+    },
+    {
+      "id": "frozen-matter",
+      "title": "Frozen matter",
+      "body": "Reveal a 3D model or image from top to bottom as the ice around it melts.",
+      "art": "tools/design-extractor",
+      "status": "official",
+      "src": "/toolcraft/frozen-matter/",
+      "upstream": {
+        "repository": "https://github.com/pixel-point/toolcraft",
+        "path": "examples/frozen-matter",
+        "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+        "license": "MIT"
+      },
+      "credit": {
+        "name": "Toolcraft",
+        "by": "Pixel Point",
+        "url": "https://toolcraft.sh",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/pixel-point/toolcraft/blob/main/LICENSE.md",
+        "sourceUrl": "https://github.com/pixel-point/toolcraft/tree/2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4/examples/frozen-matter",
+        "example": "frozen-matter"
+      }
+    },
+    {
+      "id": "grass-world",
+      "title": "Grass world",
+      "body": "A 3D lawn of grass that moves in the wind, with terrain and lighting.",
+      "art": "tools/map-maker",
+      "status": "official",
+      "src": "/toolcraft/grass-world/",
+      "upstream": {
+        "repository": "https://github.com/pixel-point/toolcraft",
+        "path": "examples/grass-world",
+        "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+        "license": "MIT"
+      },
+      "credit": {
+        "name": "Toolcraft",
+        "by": "Pixel Point",
+        "url": "https://toolcraft.sh",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/pixel-point/toolcraft/blob/main/LICENSE.md",
+        "sourceUrl": "https://github.com/pixel-point/toolcraft/tree/2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4/examples/grass-world",
+        "example": "grass-world"
+      }
+    },
+    {
+      "id": "hero",
+      "title": "Hero",
+      "body": "A configurable hero section with a projected image gallery, from Recraft.",
+      "art": "tools/documentation-generator",
+      "status": "official",
+      "src": "/toolcraft/hero/",
+      "upstream": {
+        "repository": "https://github.com/pixel-point/toolcraft",
+        "path": "examples/hero",
+        "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+        "license": "MIT"
+      },
+      "credit": {
+        "name": "Toolcraft",
+        "by": "Pixel Point",
+        "url": "https://toolcraft.sh",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/pixel-point/toolcraft/blob/main/LICENSE.md",
+        "sourceUrl": "https://github.com/pixel-point/toolcraft/tree/2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4/examples/hero",
+        "example": "hero"
+      }
+    },
+    {
+      "id": "kinetic-circle",
+      "title": "Kinetic circle",
+      "body": "An animated circle of dots with shape, color and motion controls, exported as images or video.",
+      "art": "tools/loading-spinner-generator",
+      "status": "official",
+      "src": "/toolcraft/kinetic-circle/",
+      "upstream": {
+        "repository": "https://github.com/pixel-point/toolcraft",
+        "path": "examples/kinetic-circle",
+        "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+        "license": "MIT"
+      },
+      "credit": {
+        "name": "Toolcraft",
+        "by": "Pixel Point",
+        "url": "https://toolcraft.sh",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/pixel-point/toolcraft/blob/main/LICENSE.md",
+        "sourceUrl": "https://github.com/pixel-point/toolcraft/tree/2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4/examples/kinetic-circle",
+        "example": "kinetic-circle"
+      }
+    },
+    {
+      "id": "liquid-glass",
+      "title": "Liquid glass",
+      "body": "Liquid-glass buttons and shapes with refraction, blur and highlights.",
+      "art": "tools/border-radius-generator",
+      "status": "official",
+      "src": "/toolcraft/liquid-glass/",
+      "upstream": {
+        "repository": "https://github.com/pixel-point/toolcraft",
+        "path": "examples/liquid-glass",
+        "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+        "license": "MIT"
+      },
+      "credit": {
+        "name": "Toolcraft",
+        "by": "Pixel Point",
+        "url": "https://toolcraft.sh",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/pixel-point/toolcraft/blob/main/LICENSE.md",
+        "sourceUrl": "https://github.com/pixel-point/toolcraft/tree/2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4/examples/liquid-glass",
+        "example": "liquid-glass"
+      }
+    },
+    {
+      "id": "liquid-metal",
+      "title": "Liquid metal",
+      "body": "Chrome and liquid-metal materials on 3D models and stickers, exported as images or video.",
+      "art": "tools/box-shadow-generator",
+      "status": "official",
+      "src": "/toolcraft/liquid-metal/",
+      "upstream": {
+        "repository": "https://github.com/pixel-point/toolcraft",
+        "path": "examples/liquid-metal",
+        "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+        "license": "MIT"
+      },
+      "credit": {
+        "name": "Toolcraft",
+        "by": "Pixel Point",
+        "url": "https://toolcraft.sh",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/pixel-point/toolcraft/blob/main/LICENSE.md",
+        "sourceUrl": "https://github.com/pixel-point/toolcraft/tree/2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4/examples/liquid-metal",
+        "example": "liquid-metal"
+      }
+    },
+    {
+      "id": "logo-sphere",
+      "title": "Logo sphere",
+      "body": "Arrange logos and images on a rotating sphere, then export PNG or SVG.",
+      "art": "tools/badge-generator",
+      "status": "official",
+      "src": "/toolcraft/logo-sphere/",
+      "upstream": {
+        "repository": "https://github.com/pixel-point/toolcraft",
+        "path": "examples/logo-sphere",
+        "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+        "license": "MIT"
+      },
+      "credit": {
+        "name": "Toolcraft",
+        "by": "Pixel Point",
+        "url": "https://toolcraft.sh",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/pixel-point/toolcraft/blob/main/LICENSE.md",
+        "sourceUrl": "https://github.com/pixel-point/toolcraft/tree/2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4/examples/logo-sphere",
+        "example": "logo-sphere"
+      }
+    },
+    {
+      "id": "mesh-fx",
+      "title": "Mesh FX",
+      "body": "Render a 3D model as ASCII, dither or brick art with bloom, blur and color effects.",
+      "art": "tools/html-escaper",
+      "status": "official",
+      "src": "/toolcraft/mesh-fx/",
+      "upstream": {
+        "repository": "https://github.com/pixel-point/toolcraft",
+        "path": "examples/mesh-fx",
+        "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+        "license": "MIT"
+      },
+      "credit": {
+        "name": "Toolcraft",
+        "by": "Pixel Point",
+        "url": "https://toolcraft.sh",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/pixel-point/toolcraft/blob/main/LICENSE.md",
+        "sourceUrl": "https://github.com/pixel-point/toolcraft/tree/2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4/examples/mesh-fx",
+        "example": "mesh-fx"
+      }
+    },
+    {
+      "id": "mesh-gradient",
+      "title": "Mesh gradient",
+      "body": "Paint smooth mesh gradients from color points, then export PNG, SVG or video.",
+      "art": "tools/gradient-generator",
+      "status": "official",
+      "src": "/toolcraft/mesh-gradient/",
+      "upstream": {
+        "repository": "https://github.com/pixel-point/toolcraft",
+        "path": "examples/mesh-gradient",
+        "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+        "license": "MIT"
+      },
+      "credit": {
+        "name": "Toolcraft",
+        "by": "Pixel Point",
+        "url": "https://toolcraft.sh",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/pixel-point/toolcraft/blob/main/LICENSE.md",
+        "sourceUrl": "https://github.com/pixel-point/toolcraft/tree/2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4/examples/mesh-gradient",
+        "example": "mesh-gradient"
+      }
+    },
+    {
+      "id": "micrographics",
+      "title": "Micrographics",
+      "body": "Compose small technical graphics from a template library over a photo.",
+      "art": "tools/chart-builder",
+      "status": "official",
+      "src": "/toolcraft/micrographics/",
+      "upstream": {
+        "repository": "https://github.com/pixel-point/toolcraft",
+        "path": "examples/micrographics",
+        "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+        "license": "MIT"
+      },
+      "credit": {
+        "name": "Toolcraft",
+        "by": "Pixel Point",
+        "url": "https://toolcraft.sh",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/pixel-point/toolcraft/blob/main/LICENSE.md",
+        "sourceUrl": "https://github.com/pixel-point/toolcraft/tree/2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4/examples/micrographics",
+        "example": "micrographics"
+      }
+    },
+    {
+      "id": "neon-globe",
+      "title": "Neon globe",
+      "body": "A neon globe with bands of logos and a CRT effect.",
+      "art": "tools/map-maker",
+      "status": "official",
+      "src": "/toolcraft/neon-globe/",
+      "upstream": {
+        "repository": "https://github.com/pixel-point/toolcraft",
+        "path": "examples/neon-globe",
+        "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+        "license": "MIT"
+      },
+      "credit": {
+        "name": "Toolcraft",
+        "by": "Pixel Point",
+        "url": "https://toolcraft.sh",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/pixel-point/toolcraft/blob/main/LICENSE.md",
+        "sourceUrl": "https://github.com/pixel-point/toolcraft/tree/2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4/examples/neon-globe",
+        "example": "neon-globe"
+      }
+    },
+    {
+      "id": "neon-iceberg",
+      "title": "Neon iceberg",
+      "body": "A neon 3D iceberg scene.",
+      "art": "tools/design-extractor",
+      "status": "official",
+      "src": "/toolcraft/neon-iceberg/",
+      "upstream": {
+        "repository": "https://github.com/pixel-point/toolcraft",
+        "path": "examples/neon-iceberg",
+        "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+        "license": "MIT"
+      },
+      "credit": {
+        "name": "Toolcraft",
+        "by": "Pixel Point",
+        "url": "https://toolcraft.sh",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/pixel-point/toolcraft/blob/main/LICENSE.md",
+        "sourceUrl": "https://github.com/pixel-point/toolcraft/tree/2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4/examples/neon-iceberg",
+        "example": "neon-iceberg"
+      }
+    },
+    {
+      "id": "particle-typography",
+      "title": "Particle typography",
+      "body": "Type made of particles with physics and timing, exported as images or video.",
+      "art": "tools/font-scale",
+      "status": "official",
+      "src": "/toolcraft/particle-typography/",
+      "upstream": {
+        "repository": "https://github.com/pixel-point/toolcraft",
+        "path": "examples/particle-typography",
+        "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+        "license": "MIT"
+      },
+      "credit": {
+        "name": "Toolcraft",
+        "by": "Pixel Point",
+        "url": "https://toolcraft.sh",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/pixel-point/toolcraft/blob/main/LICENSE.md",
+        "sourceUrl": "https://github.com/pixel-point/toolcraft/tree/2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4/examples/particle-typography",
+        "example": "particle-typography"
+      }
+    },
+    {
+      "id": "polar-signals",
+      "title": "Polar Signals flame graph",
+      "body": "Style and explore a flame graph.",
+      "art": "tools/chart-builder",
+      "status": "official",
+      "src": "/toolcraft/polar-signals/",
+      "upstream": {
+        "repository": "https://github.com/pixel-point/toolcraft",
+        "path": "examples/polar-signals",
+        "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+        "license": "MIT"
+      },
+      "credit": {
+        "name": "Toolcraft",
+        "by": "Pixel Point",
+        "url": "https://toolcraft.sh",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/pixel-point/toolcraft/blob/main/LICENSE.md",
+        "sourceUrl": "https://github.com/pixel-point/toolcraft/tree/2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4/examples/polar-signals",
+        "example": "polar-signals"
+      }
+    },
+    {
+      "id": "prism-flow",
+      "title": "Prism flow",
+      "body": "Flowing prism light effects.",
+      "art": "tools/gradient-generator",
+      "status": "official",
+      "src": "/toolcraft/prism-flow/",
+      "upstream": {
+        "repository": "https://github.com/pixel-point/toolcraft",
+        "path": "examples/prism-flow",
+        "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+        "license": "MIT"
+      },
+      "credit": {
+        "name": "Toolcraft",
+        "by": "Pixel Point",
+        "url": "https://toolcraft.sh",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/pixel-point/toolcraft/blob/main/LICENSE.md",
+        "sourceUrl": "https://github.com/pixel-point/toolcraft/tree/2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4/examples/prism-flow",
+        "example": "prism-flow"
+      }
+    },
+    {
+      "id": "spatial-gallery",
+      "title": "Spatial gallery",
+      "body": "A 3D gallery of cards with depth, physics and interaction.",
+      "art": "tools/table-generator",
+      "status": "official",
+      "src": "/toolcraft/spatial-gallery/",
+      "upstream": {
+        "repository": "https://github.com/pixel-point/toolcraft",
+        "path": "examples/spatial-gallery",
+        "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+        "license": "MIT"
+      },
+      "credit": {
+        "name": "Toolcraft",
+        "by": "Pixel Point",
+        "url": "https://toolcraft.sh",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/pixel-point/toolcraft/blob/main/LICENSE.md",
+        "sourceUrl": "https://github.com/pixel-point/toolcraft/tree/2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4/examples/spatial-gallery",
+        "example": "spatial-gallery"
+      }
+    },
+    {
+      "id": "studio-room",
+      "title": "Studio room",
+      "body": "A configurable 3D room of grids and image tiles, from Recraft.",
+      "art": "tools/spacing-scale-generator",
+      "status": "official",
+      "src": "/toolcraft/studio-room/",
+      "upstream": {
+        "repository": "https://github.com/pixel-point/toolcraft",
+        "path": "examples/studio-room",
+        "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+        "license": "MIT"
+      },
+      "credit": {
+        "name": "Toolcraft",
+        "by": "Pixel Point",
+        "url": "https://toolcraft.sh",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/pixel-point/toolcraft/blob/main/LICENSE.md",
+        "sourceUrl": "https://github.com/pixel-point/toolcraft/tree/2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4/examples/studio-room",
+        "example": "studio-room"
+      }
+    },
+    {
+      "id": "suminagashi-studio",
+      "title": "Suminagashi studio",
+      "body": "Marbled ink on paper, in the Japanese suminagashi style.",
+      "art": "tools/loupe-tool",
+      "status": "official",
+      "src": "/toolcraft/suminagashi-studio/",
+      "upstream": {
+        "repository": "https://github.com/pixel-point/toolcraft",
+        "path": "examples/suminagashi-studio",
+        "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+        "license": "MIT"
+      },
+      "credit": {
+        "name": "Toolcraft",
+        "by": "Pixel Point",
+        "url": "https://toolcraft.sh",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/pixel-point/toolcraft/blob/main/LICENSE.md",
+        "sourceUrl": "https://github.com/pixel-point/toolcraft/tree/2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4/examples/suminagashi-studio",
+        "example": "suminagashi-studio"
+      }
+    },
+    {
+      "id": "vesta-split-flap",
+      "title": "Vesta split-flap",
+      "body": "A split-flap board that flips to show your message, exported as images or video.",
+      "art": "tools/timeline-generator",
+      "status": "official",
+      "src": "/toolcraft/vesta-split-flap/",
+      "upstream": {
+        "repository": "https://github.com/pixel-point/toolcraft",
+        "path": "examples/vesta-split-flap",
+        "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+        "license": "MIT"
+      },
+      "credit": {
+        "name": "Toolcraft",
+        "by": "Pixel Point",
+        "url": "https://toolcraft.sh",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/pixel-point/toolcraft/blob/main/LICENSE.md",
+        "sourceUrl": "https://github.com/pixel-point/toolcraft/tree/2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4/examples/vesta-split-flap",
+        "example": "vesta-split-flap"
+      }
+    },
+    {
+      "id": "work-with-masks",
+      "title": "Work with masks",
+      "body": "A configurable header and hero section built on image masks.",
+      "art": "tools/html-viewer",
+      "status": "official",
+      "src": "/toolcraft/work-with-masks/",
+      "upstream": {
+        "repository": "https://github.com/pixel-point/toolcraft",
+        "path": "examples/work-with-masks",
+        "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+        "license": "MIT"
+      },
+      "credit": {
+        "name": "Toolcraft",
+        "by": "Pixel Point",
+        "url": "https://toolcraft.sh",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/pixel-point/toolcraft/blob/main/LICENSE.md",
+        "sourceUrl": "https://github.com/pixel-point/toolcraft/tree/2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4/examples/work-with-masks",
+        "example": "work-with-masks"
+      }
+    }
+  ]
+}

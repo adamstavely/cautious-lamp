@@ -1,0 +1,13 @@
+{
+  "id": "studio-room",
+  "title": "Studio room",
+  "body": "A configurable 3D room of grids and image tiles, from Recraft.",
+  "art": "tools/spacing-scale-generator",
+  "status": "official",
+  "upstream": {
+    "repository": "https://github.com/pixel-point/toolcraft",
+    "path": "examples/studio-room",
+    "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+    "license": "MIT"
+  }
+}

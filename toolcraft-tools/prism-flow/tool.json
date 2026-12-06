@@ -1,0 +1,13 @@
+{
+  "id": "prism-flow",
+  "title": "Prism flow",
+  "body": "Flowing prism light effects.",
+  "art": "tools/gradient-generator",
+  "status": "official",
+  "upstream": {
+    "repository": "https://github.com/pixel-point/toolcraft",
+    "path": "examples/prism-flow",
+    "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+    "license": "MIT"
+  }
+}

@@ -255,6 +255,7 @@
     "src/views/Wizard.vue",
     "src/views/WorkspaceDetail.vue",
     "src/views/WorkspaceManagement.vue",
-    "src/views/WritingContent.vue"
+    "src/views/WritingContent.vue",
+    "src/components/toolcraft/ToolcraftCredit.vue"
   ]
 }

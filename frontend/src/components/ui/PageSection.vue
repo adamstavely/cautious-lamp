@@ -3,7 +3,7 @@
     <div v-if="title || $slots.actions" class="page-section-head" :class="{ 'page-section-head-split': $slots.actions }">
       <div>
         <h2 v-if="title" :id="headingId" class="page-section-title">{{ title }}</h2>
-        <p v-if="description" class="page-section-description">{{ description }}</p>
+        <p v-if="description || $slots.description" class="page-section-description"><slot name="description">{{ description }}</slot></p>
       </div>
       <div v-if="$slots.actions" class="flex flex-wrap gap-3"><slot name="actions" /></div>
     </div>

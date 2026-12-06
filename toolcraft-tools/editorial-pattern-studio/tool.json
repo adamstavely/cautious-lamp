@@ -1,0 +1,13 @@
+{
+  "id": "editorial-pattern-studio",
+  "title": "Editorial pattern studio",
+  "body": "Generate line patterns for editorial layouts from field equations and palettes.",
+  "art": "tools/spacing-scale-generator",
+  "status": "official",
+  "upstream": {
+    "repository": "https://github.com/pixel-point/toolcraft",
+    "path": "examples/editorial-pattern-studio",
+    "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+    "license": "MIT"
+  }
+}

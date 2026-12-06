@@ -1,0 +1,13 @@
+{
+  "id": "donut-studio",
+  "title": "Donut studio",
+  "body": "Design and render 3D donuts.",
+  "art": "tools/loading-spinner-generator",
+  "status": "official",
+  "upstream": {
+    "repository": "https://github.com/pixel-point/toolcraft",
+    "path": "examples/donut-studio",
+    "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+    "license": "MIT"
+  }
+}

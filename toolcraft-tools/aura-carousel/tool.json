@@ -1,0 +1,13 @@
+{
+  "id": "aura-carousel",
+  "title": "Aura carousel",
+  "body": "A glowing image carousel with a light-dispersion effect, for hero sections.",
+  "art": "tools/css-animation-generator",
+  "status": "official",
+  "upstream": {
+    "repository": "https://github.com/pixel-point/toolcraft",
+    "path": "examples/aura-carousel",
+    "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+    "license": "MIT"
+  }
+}
