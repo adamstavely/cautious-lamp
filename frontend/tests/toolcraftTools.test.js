@@ -164,13 +164,13 @@ describe('the Tools page', () => {
     expect(card.getAttribute('target')).toBe('_blank');
     expect(card.getAttribute('rel')).toContain('noopener');
 
-    const text = visibleText(root);
-    expect(text).toContain('Toolcraft tools');
-    expect(text).toContain('Built with Toolcraft by Pixel Point');
-    expect(text).toContain('MIT license');
+    // Credited once, in the section's subtitle, not on every card
+    const subtitle = visibleText(root.querySelector('.toolcraft-credit').closest('p'));
+    expect(subtitle).toContain('Creative tools, built with Toolcraft by Pixel Point under the MIT license, from the Toolcraft examples. Each one opens in a new tab.');
+    expect(root.querySelectorAll('.toolcraft-credit')).toHaveLength(1);
+    expect(visibleText(card)).not.toContain('Pixel Point');
     const links = [...root.querySelectorAll('.toolcraft-credit a')].map((a) => a.getAttribute('href'));
     expect(links).toEqual(expect.arrayContaining(['https://toolcraft.sh', findTool(TOOL).credit.licenseUrl, toolcraftCredit().sources[0].url]));
-    // Each card is one link, so the credit inside it must not add another
     expect(root.querySelectorAll('a a')).toHaveLength(0);
   });
 

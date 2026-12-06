@@ -14,8 +14,8 @@ page shows.
 
 Every tool runs on the Toolcraft runtime, and Toolcraft is MIT-licensed
 (Copyright © 2026 Pixel Point); every example ships its own MIT `LICENSE.md`.
-The Tools page credits Toolcraft on each tool's card, and under the cards links
-to Toolcraft, its license and the upstream source. The credit comes from
+The Tools page credits Toolcraft once, in the subtitle of its Toolcraft tools
+section, with links to Toolcraft, its license and the upstream source. The credit comes from
 `creditFor()` in `build.mjs`, and each catalog entry records the exact upstream
 source of its tool.
 

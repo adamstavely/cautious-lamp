@@ -13,7 +13,10 @@
       </div>
     </PageSection>
 
-    <PageSection title="Toolcraft tools" description="Creative tools built with Toolcraft. Each one opens in a new tab." divided>
+    <PageSection title="Toolcraft tools" divided>
+      <template #description>
+        Creative tools<template v-if="credit">, <ToolcraftCredit :credit="credit" /></template>. Each one opens in a new tab.
+      </template>
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
         <UiCard
           v-for="tool in toolcraftTools"
@@ -25,13 +28,11 @@
           compact
         >
           {{ tool.body }}
-          <template #footer>
-            <span v-if="built[tool.id] === false" class="toolcraft-missing">Not built yet: run npm run tools:build, then reload.</span>
-            <ToolcraftCredit v-else :credit="tool.credit" compact />
+          <template v-if="built[tool.id] === false" #footer>
+            <span class="toolcraft-missing">Not built yet: run npm run tools:build, then reload.</span>
           </template>
         </UiCard>
       </div>
-      <ToolcraftCredit v-if="credit" class="mt-4" :credit="credit" />
     </PageSection>
 
     <PageSection title="All tools" description="Everything for color, type, layout, content, images and code." divided>
