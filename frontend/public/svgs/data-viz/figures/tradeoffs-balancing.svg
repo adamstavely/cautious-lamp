@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 250" width="480" height="250">
+  <title>Balancing parameters: when screenspace is decreased, the number of pages, abstraction and interaction are increased to compensate.</title>
+  <defs><style>
+.dv-tile{fill:light-dark(#ffffff,#2a2a2e);stroke:light-dark(#e4e7ec,rgba(255,255,255,0.1))}
+.dv-panel{fill:light-dark(#f7f8fa,#232327);stroke:light-dark(#e4e7ec,rgba(255,255,255,0.1))}
+.dv-line{stroke:light-dark(#e6e9ee,#44464d)}
+.dv-line-fill{fill:light-dark(#e6e9ee,#44464d)}
+.dv-sub{stroke:light-dark(#c9ced6,#5c5f67)}
+.dv-sub-fill{fill:light-dark(#c9ced6,#5c5f67)}
+.dv-sub-box{fill:light-dark(#ffffff,#2a2a2e);stroke:light-dark(#c9ced6,#5c5f67)}
+.dv-mark{fill:light-dark(#dce8fb,#263a5c);stroke:light-dark(#8fb0e8,#6f93d1)}
+.dv-mark-fill{fill:light-dark(#dce8fb,#263a5c)}
+.dv-ink{stroke:light-dark(#2f5ea8,#cfdffb)}
+.dv-ink-fill{fill:light-dark(#2f5ea8,#cfdffb)}
+.dv-ink-box{fill:light-dark(#ffffff,#2a2a2e);stroke:light-dark(#2f5ea8,#cfdffb)}
+.dv-paper{fill:light-dark(#ffffff,#2a2a2e)}
+.dv-h2{fill:light-dark(#6e56cf,#b4a5f5)}
+.dv-h3{fill:light-dark(#d6409f,#f19cc9)}
+.dv-h4{fill:light-dark(#1f9aa8,#7fd6df)}
+.dv-good{fill:light-dark(#2f9e5a,#6fd39a)}
+.dv-warn{fill:light-dark(#d68a1f,#f2c06b)}
+.dv-bad{fill:light-dark(#d64545,#f08a8a)}
+.dv-warm-a{stop-color:light-dark(#f6b26b,#b8743a)}
+.dv-warm-b{stop-color:light-dark(#e06c8c,#a84a66)}
+.dv-text{fill:light-dark(#3b4250,#c9ced6);font-family:"Inter Variable","Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:13px}
+.dv-text-strong{fill:light-dark(#1f2430,#eef0f3);font-family:"Inter Variable","Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:14px;font-weight:600}
+.dv-text-small{fill:light-dark(#5b6270,#a3a8b2);font-family:"Inter Variable","Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:11px;font-style:italic}
+.dv-num{fill:light-dark(#2f5ea8,#cfdffb);font-family:"Inter Variable","Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700}
+</style></defs>
+  <rect class="dv-line-fill" x="45" y="24" width="10" height="150" rx="5"/><rect class="dv-sub-fill" x="45" y="136.5" width="10" height="37.5" rx="5"/><circle class="dv-ink-box" cx="50" cy="136.5" r="11" stroke-width="3"/><path class="dv-bad" d="M76 144.5 l-8 -12 h16 Z"/><text class="dv-text-strong" x="50" y="202" text-anchor="middle">Screenspace</text><text class="dv-text-small" x="50" y="220" text-anchor="middle">decreased</text><rect class="dv-line-fill" x="165" y="24" width="10" height="150" rx="5"/><rect class="dv-ink-fill" x="165" y="69" width="10" height="105" rx="5"/><circle class="dv-ink-box" cx="170" cy="69" r="11" stroke-width="3"/><path class="dv-good" d="M196 61 l-8 12 h16 Z"/><text class="dv-text-strong" x="170" y="202" text-anchor="middle">Pages</text><text class="dv-text-small" x="170" y="220" text-anchor="middle">increased</text><rect class="dv-line-fill" x="285" y="24" width="10" height="150" rx="5"/><rect class="dv-ink-fill" x="285" y="81" width="10" height="93" rx="5"/><circle class="dv-ink-box" cx="290" cy="81" r="11" stroke-width="3"/><path class="dv-good" d="M316 73 l-8 12 h16 Z"/><text class="dv-text-strong" x="290" y="202" text-anchor="middle">Abstraction</text><text class="dv-text-small" x="290" y="220" text-anchor="middle">increased</text><rect class="dv-line-fill" x="405" y="24" width="10" height="150" rx="5"/><rect class="dv-ink-fill" x="405" y="61.5" width="10" height="112.5" rx="5"/><circle class="dv-ink-box" cx="410" cy="61.5" r="11" stroke-width="3"/><path class="dv-good" d="M436 53.5 l-8 12 h16 Z"/><text class="dv-text-strong" x="410" y="202" text-anchor="middle">Interaction</text><text class="dv-text-small" x="410" y="220" text-anchor="middle">increased</text>
+</svg>

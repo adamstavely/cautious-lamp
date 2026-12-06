@@ -54,19 +54,25 @@ const guidanceLinks = [
     text: 'Types of dashboards',
     link: '/data-viz/types-of-dashboards',
     art: 'foundations/dashboard-types',
-    description: 'Curated versus data-collection dashboards, when to use each, and the design tradeoffs between them.',
+    description: 'Curated versus data-collection dashboards: what each type is for and the patterns it uses.',
   },
   {
     text: 'Dashboard patterns',
     link: '/data-viz/dashboard-patterns',
     art: 'foundations/dashboard-patterns',
-    description: 'Patterns for data, meta information, visual representations, layout, interaction and color.',
+    description: 'Patterns for data, meta information, visual representations, interaction, screenspace, structure, layout and color, with printable cheatsheets.',
   },
   {
-    text: 'Dashboard design',
+    text: 'Dashboard design process',
     link: '/data-viz/dashboard-design',
-    art: 'patterns/data-visualization',
-    description: 'A short overview of curated and data-collection dashboards and their goals.',
+    art: 'foundations/dashboard-process',
+    description: 'Guidelines and a seven-stage process, from clarifying the context to choosing interactions.',
+  },
+  {
+    text: 'Dashboard design tradeoffs',
+    link: '/data-viz/dashboard-tradeoffs',
+    art: 'foundations/dashboard-tradeoffs',
+    description: 'Balance screenspace, number of pages, abstraction and interaction.',
   },
 ];
 </script>

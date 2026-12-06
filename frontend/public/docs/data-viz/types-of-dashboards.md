@@ -23,6 +23,11 @@ We see a distinction between **curated dashboards** and **data collection dashbo
 
 ### Static Dashboards
 
+<figure class="dv-figure">
+<img src="/svgs/data-viz/types/static.svg" alt="A static dashboard: three key numbers with trend arrows and sparklines, above two charts, all on one screen." class="dv-art dv-art-sm" />
+<figcaption>Static dashboards fit key values on a single, non-interactive screen.</figcaption>
+</figure>
+
 Common design patterns:
 
 - **Flat** structure
@@ -36,6 +41,11 @@ By static dashboard, we refer to the traditional notion of a dashboard as a *non
 ---
 
 ### Magazine Dashboards
+
+<figure class="dv-figure">
+<img src="/svgs/data-viz/types/magazine.svg" alt="A magazine dashboard: a headline and paragraphs of text with a chart, a list and a table placed within a long scrolling page." class="dv-art dv-art-sm" />
+<figcaption>Magazine dashboards interleave narrative text with charts and tables down a long page.</figcaption>
+</figure>
 
 Common design patterns:
 
@@ -53,6 +63,11 @@ As an example, The Economist Covid-19 tracker provides viewers with a snapshot o
 
 ### Infographic Dashboards
 
+<figure class="dv-figure">
+<img src="/svgs/data-viz/types/infographic.svg" alt="An infographic dashboard: a decorative header, a row of person pictograms with a large "7 in 10" figure, and an annotated area chart." class="dv-art dv-art-sm" />
+<figcaption>Infographic dashboards use pictograms, annotation and decoration to tell a story.</figcaption>
+</figure>
+
 Common design patterns:
 
 - **Annotations**
@@ -68,6 +83,11 @@ Infographic dashboards are often used to represent static datasets; e.g., presen
 
 ### Embedded Mini Dashboards
 
+<figure class="dv-figure">
+<img src="/svgs/data-viz/types/mini.svg" alt="An embedded mini dashboard: a small highlighted panel with a key number, a sparkline and a progress bar beside article text in another interface." class="dv-art dv-art-sm" />
+<figcaption>Mini dashboards sit inside another interface and link out to a fuller dashboard.</figcaption>
+</figure>
+
 Common design patterns:
 
 - **Flat** structure
@@ -81,6 +101,11 @@ Dashboards can be embedded into other applications such as news websites. These 
 ## Data Collection Dashboards
 
 ### Analytic Dashboards
+
+<figure class="dv-figure">
+<img src="/svgs/data-viz/types/analytic.svg" alt="An analytic dashboard: tabs and a filter dropdown above a list, a line chart with a brushed range, a bar chart and a scatter plot with a tooltip." class="dv-art dv-art-sm" />
+<figcaption>Analytic dashboards link interactive charts that fit on one screen for comparison.</figcaption>
+</figure>
 
 Common design patterns:
 
@@ -100,6 +125,11 @@ This dashboard type is what Stephen Few would call a *Faceted Analytic Display*.
 
 ### Repository Dashboards
 
+<figure class="dv-figure">
+<img src="/svgs/data-viz/types/repository.svg" alt="A repository dashboard: a search field above a grid of twelve small charts that continues past the bottom of the screen." class="dv-art dv-art-sm" />
+<figcaption>Repository dashboards collect many charts on one searchable, scrolling page.</figcaption>
+</figure>
+
 Common design patterns:
 
 - **Overflow** page structure
@@ -118,74 +148,19 @@ Many dashboards list a multitude of charts on a single website, with **overflow*
 
 ## Design Tradeoffs
 
-> **Source**: This content is adapted from the [Dashboard Design Patterns - Tradeoffs](https://github.com/dashboarddesignpatterns/dashboarddesignpatterns.github.io/blob/main/tradeoffs.md) project.
+Each type balances four parameters differently: **screenspace**, the number of **pages**, the amount of **abstraction**, and the amount of **interaction**. Minimizing one means increasing one or more of the others. A mini dashboard, for example, has very little screenspace, so it relies on abstraction and navigation; an analytic dashboard avoids overflow, so it relies on interaction and multiple pages.
 
-Every design process and design problem is unique in that several parameters must be considered: users, tasks, contexts, devices, etc. Design tradeoffs are inevitable when no solution is optimal, i.e., when the specific parameters of a design problem have contradictory knowledge (e.g., guidelines, heuristics, solutions). Dashboard designers can use this knowledge to inform their approach, but other activities (deliberate or otherwise) will be necessary: e.g., reasoning and logic, experimentation and prototyping, user-centered design and evaluation. Decisions may likely influence or conflict with other decisions, causing further design tradeoffs to be necessary, requiring constant iteration towards good design.
+<figure class="dv-figure">
+<img src="/svgs/data-viz/figures/tradeoffs-parameters.svg" alt="The four parameters, screenspace, number of pages, abstraction and interaction, each connected to the other three by two-way arrows." class="dv-art dv-art-md" />
+</figure>
 
-### Four Parameters
-
-In dashboard design, there are **four parameters**, mentioned below in no particular order:
-
-* the **screenspace** you have available for your design
-* the number of **pages** that you distribute your information across, given that you can only view one page at a time
-* the amount of **abstraction** in your data and information
-* the amount of **interactivity** required to access information in your dashboard
-
-Each of these parameters, you can either **increase** or **decrease**. For example:
-
-* you **increase screenspace** by showing the dashboard on a larger screen or using an overflow (page scroll)
-* you **decrease screenspace** by showing it on a mobile phone or embedding the dashboard into an existing UI
-* you **increase the number of pages** by distributing content across more pages
-* you **decrease the number of pages** by combining content into the same page
-* you **increase abstraction** by showing aggregated data, single values, or derived values
-* you **decrease abstraction** by showing more detail about your data and information
-* you **increase interactivity** by providing means for exploration, navigation, filter & focus, and personalization
-* you **decrease interactivity** by reducing interactive means
-
-Now, ideally, you want to **minimize all of these parameters**:
-
-* **minimize screenspace** because the less space your dashboard takes, the better you can embed it or show it on mobile
-* **minimize abstraction** to show as much of your data and information to your viewer
-* **minimize the number of pages** because then a viewer sees all the information at a glance
-* **minimize interaction** because a viewer can do other things while observing the dashboard and no information is hidden
-
-### Balancing Parameters
-
-If your data, information, and context allows you to easily minimize all of these parameters you are good. However, in many cases your data and information are too much to minimize all parameters easily. In that case, you need to **make tradeoffs**.
-
-The tradeoffs you are making by trying to minimize one component can be explained through the metaphor of **stress**:
-
-* The more you minimize each of your parameters, the more stress you include upon the other parameters
-* The more you maximize your parameters, the less stress you induce
-
-The goal of the design process is to optimize the balance of parameters in your dashboard by minimizing the stress in your design.
-
-Let's look at how increasing/decreasing one parameter affects the others:
-
-* if you want to **decrease screenspace**, you must:
-  * **increase the number of pages** (e.g., by moving content to other pages), or
-  * **increase interactivity** (e.g., by providing mechanisms for filtering and detail-on-demand), or
-  * **increase abstraction** (e.g., by aggregating your data, or removing details from the visualizations)
-* vice-versa, if you can **increase screenspace** (e.g., by switching to a larger screen), you **can**:
-  * **decrease the number of pages**, or
-  * **decrease interactivity**, or
-  * **decrease abstraction**
-
-The same holds true for all mutual relationships between these four parameters. Moreover, you can:
-
-* increase a single **same parameter**, e.g., reducing space by increasing interactivity
-* increase multiple of the **other parameters by some fraction**, e.g., reducing space by adding some interactivity and somewhat increasing abstraction
-
-This leads us to the following conclusion:
-
-**Minimizing one parameter, requires increasing one or more of the other parameters.**
+Read [Dashboard design tradeoffs](/data-viz/dashboard-tradeoffs) for how to balance them, and the [dashboard design process](/data-viz/dashboard-design) for where they come up.
 
 ---
 
 ## References
 
 - [Dashboard Design Patterns - Types](https://github.com/dashboarddesignpatterns/dashboarddesignpatterns.github.io/blob/main/types.md)
-- [Dashboard Design Patterns - Tradeoffs](https://github.com/dashboarddesignpatterns/dashboarddesignpatterns.github.io/blob/main/tradeoffs.md)
 - Segel, E., & Heer, J. (2010). Narrative visualization: Telling stories with data. *IEEE transactions on visualization and computer graphics*, 16(6), 1139-1148.
 - Few, S. (2006). *Information dashboard design: The effective visual communication of data*. O'Reilly Media.
 

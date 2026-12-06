@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <title>Magazine dashboard: a long page that interleaves narrative text, charts and tables</title>
+  <defs><style>
+.dv-tile{fill:light-dark(#ffffff,#2a2a2e);stroke:light-dark(#e4e7ec,rgba(255,255,255,0.1))}
+.dv-panel{fill:light-dark(#f7f8fa,#232327);stroke:light-dark(#e4e7ec,rgba(255,255,255,0.1))}
+.dv-line{stroke:light-dark(#e6e9ee,#44464d)}
+.dv-line-fill{fill:light-dark(#e6e9ee,#44464d)}
+.dv-sub{stroke:light-dark(#c9ced6,#5c5f67)}
+.dv-sub-fill{fill:light-dark(#c9ced6,#5c5f67)}
+.dv-sub-box{fill:light-dark(#ffffff,#2a2a2e);stroke:light-dark(#c9ced6,#5c5f67)}
+.dv-mark{fill:light-dark(#dce8fb,#263a5c);stroke:light-dark(#8fb0e8,#6f93d1)}
+.dv-mark-fill{fill:light-dark(#dce8fb,#263a5c)}
+.dv-ink{stroke:light-dark(#2f5ea8,#cfdffb)}
+.dv-ink-fill{fill:light-dark(#2f5ea8,#cfdffb)}
+.dv-ink-box{fill:light-dark(#ffffff,#2a2a2e);stroke:light-dark(#2f5ea8,#cfdffb)}
+.dv-paper{fill:light-dark(#ffffff,#2a2a2e)}
+.dv-h2{fill:light-dark(#6e56cf,#b4a5f5)}
+.dv-h3{fill:light-dark(#d6409f,#f19cc9)}
+.dv-h4{fill:light-dark(#1f9aa8,#7fd6df)}
+.dv-good{fill:light-dark(#2f9e5a,#6fd39a)}
+.dv-warn{fill:light-dark(#d68a1f,#f2c06b)}
+.dv-bad{fill:light-dark(#d64545,#f08a8a)}
+.dv-warm-a{stop-color:light-dark(#f6b26b,#b8743a)}
+.dv-warm-b{stop-color:light-dark(#e06c8c,#a84a66)}
+.dv-text{fill:light-dark(#3b4250,#c9ced6);font-family:"Inter Variable","Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:13px}
+.dv-text-strong{fill:light-dark(#1f2430,#eef0f3);font-family:"Inter Variable","Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:14px;font-weight:600}
+.dv-text-small{fill:light-dark(#5b6270,#a3a8b2);font-family:"Inter Variable","Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:11px;font-style:italic}
+.dv-num{fill:light-dark(#2f5ea8,#cfdffb);font-family:"Inter Variable","Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700}
+</style></defs>
+  <rect class="dv-tile" x="4" y="4" width="312" height="192" rx="14" stroke-width="1.5"/><path class="dv-line" d="M4 26 H316" stroke-width="1.5"/><circle class="dv-line-fill" cx="20" cy="15" r="3.5"/><circle class="dv-line-fill" cx="32" cy="15" r="3.5"/><circle class="dv-line-fill" cx="44" cy="15" r="3.5"/><path class="dv-ink" d="M30 44 H170" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path class="dv-line" d="M30 60 H250" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path class="dv-line" d="M30 70 H230" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect class="dv-sub-box" x="30" y="82" width="168" height="60" rx="6" stroke-width="1.5"/><path class="dv-ink" d="M42 132 L70.8 114 L99.6 120 L135.60000000000002 98 L186 106" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path class="dv-line" d="M210 88 H290" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path class="dv-line" d="M210 98 H280" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path class="dv-line" d="M210 108 H286" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path class="dv-line" d="M210 118 H270" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path class="dv-line" d="M210 128 H282" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path class="dv-line" d="M30 156 H260" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path class="dv-line" d="M30 166 H240" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect class="dv-sub-box" x="30" y="176" width="260" height="30" rx="6" stroke-width="1.5"/><path class="dv-line" d="M30 186 H290 M120 176 V196 M210 176 V196" stroke-width="1.5"/><rect class="dv-paper" x="5" y="186" width="310" height="9" opacity="0.7"/><path class="dv-ink" d="M300 150 V182 M295 176 L300 182 L305 176" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

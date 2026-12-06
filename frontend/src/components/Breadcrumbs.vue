@@ -101,6 +101,8 @@ const crumbs = computed(() => {
     '/hcd': 'HCD',
     '/hcd/session-replay': 'Session Replay',
     '/tools': 'Tools',
+    '/data-viz/dashboard-design': 'Dashboard Design Process',
+    '/data-viz/dashboard-tradeoffs': 'Dashboard Design Tradeoffs',
     '/tools/gradient-generator': 'Gradient Generator',
     '/guidelines': 'Guidelines',
     '/palette-builder': 'Palette Builder',

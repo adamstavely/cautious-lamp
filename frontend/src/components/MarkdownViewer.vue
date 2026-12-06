@@ -179,9 +179,14 @@ const foundationHeroCards = {
     spot: 'foundations/dashboard-types'
   },
   '/data-viz/dashboard-design': {
-    title: 'Dashboard Design',
-    description: 'Design dashboards around the decisions people need to make: choose the right dashboard type, prioritize what matters, and keep data easy to scan.',
-    spot: 'foundations/dashboard-types',
+    title: 'Dashboard Design Process',
+    description: 'Guidelines for dashboard design, and a seven-stage process from clarifying the context to choosing interactions, linked to the dashboard patterns for each stage.',
+    spot: 'foundations/dashboard-process',
+  },
+  '/data-viz/dashboard-tradeoffs': {
+    title: 'Dashboard Design Tradeoffs',
+    description: 'Balance screenspace, number of pages, abstraction and interaction: minimizing one means increasing one or more of the others.',
+    spot: 'foundations/dashboard-tradeoffs',
   },
   '/data-viz/dashboard-patterns': {
     title: 'Dashboard Patterns',
@@ -541,6 +546,7 @@ const getFilePath = (docPath) => {
     '/data-viz/types-of-dashboards': '/docs/data-viz/types-of-dashboards.md',
     '/data-viz/dashboard-patterns': '/docs/data-viz/dashboard-patterns.md',
     '/data-viz/dashboard-design': '/docs/data-viz/dashboard-design.md',
+    '/data-viz/dashboard-tradeoffs': '/docs/data-viz/dashboard-tradeoffs.md',
     '/': '/docs/index.md'
   };
   
@@ -917,7 +923,38 @@ onBeforeUnmount(() => {
 .md-prose :deep(svg) {
   @apply block w-full h-full overflow-visible;
 }
+/* A <style> inside defs still applies, so only its box is hidden */
 .md-prose :deep(svg defs) {
   @apply absolute w-0 h-0 overflow-hidden;
+}
+
+/* Dashboard guidance figures (public/svgs/data-viz): a figure, sized by its class */
+.md-prose :deep(.dv-figure) {
+  @apply my-8;
+}
+.md-prose :deep(svg.dv-art) {
+  @apply mx-auto h-auto max-w-full;
+}
+.md-prose :deep(svg.dv-art-md) {
+  @apply max-w-xl;
+}
+.md-prose :deep(svg.dv-art-sm) {
+  @apply max-w-md;
+}
+.md-prose :deep(.dv-figure figcaption) {
+  @apply mt-3 text-center text-sm text-ink-muted;
+}
+/* A pattern: its icon beside its definition */
+.md-prose :deep(.dv-pattern) {
+  @apply my-5 flex items-start gap-4;
+}
+.md-prose :deep(svg.dv-pattern-icon) {
+  @apply mt-0.5 h-12 w-12 shrink-0;
+}
+.md-prose :deep(.dv-pattern p) {
+  @apply my-0;
+}
+.md-prose :deep(.dv-pattern ul) {
+  @apply mt-3 mb-0;
 }
 </style>

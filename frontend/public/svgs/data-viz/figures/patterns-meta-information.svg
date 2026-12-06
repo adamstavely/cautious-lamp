@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 136" width="640" height="136">
+  <title>Meta information patterns</title>
+  <defs><style>
+.dv-tile{fill:light-dark(#ffffff,#2a2a2e);stroke:light-dark(#e4e7ec,rgba(255,255,255,0.1))}
+.dv-panel{fill:light-dark(#f7f8fa,#232327);stroke:light-dark(#e4e7ec,rgba(255,255,255,0.1))}
+.dv-line{stroke:light-dark(#e6e9ee,#44464d)}
+.dv-line-fill{fill:light-dark(#e6e9ee,#44464d)}
+.dv-sub{stroke:light-dark(#c9ced6,#5c5f67)}
+.dv-sub-fill{fill:light-dark(#c9ced6,#5c5f67)}
+.dv-sub-box{fill:light-dark(#ffffff,#2a2a2e);stroke:light-dark(#c9ced6,#5c5f67)}
+.dv-mark{fill:light-dark(#dce8fb,#263a5c);stroke:light-dark(#8fb0e8,#6f93d1)}
+.dv-mark-fill{fill:light-dark(#dce8fb,#263a5c)}
+.dv-ink{stroke:light-dark(#2f5ea8,#cfdffb)}
+.dv-ink-fill{fill:light-dark(#2f5ea8,#cfdffb)}
+.dv-ink-box{fill:light-dark(#ffffff,#2a2a2e);stroke:light-dark(#2f5ea8,#cfdffb)}
+.dv-paper{fill:light-dark(#ffffff,#2a2a2e)}
+.dv-h2{fill:light-dark(#6e56cf,#b4a5f5)}
+.dv-h3{fill:light-dark(#d6409f,#f19cc9)}
+.dv-h4{fill:light-dark(#1f9aa8,#7fd6df)}
+.dv-good{fill:light-dark(#2f9e5a,#6fd39a)}
+.dv-warn{fill:light-dark(#d68a1f,#f2c06b)}
+.dv-bad{fill:light-dark(#d64545,#f08a8a)}
+.dv-warm-a{stop-color:light-dark(#f6b26b,#b8743a)}
+.dv-warm-b{stop-color:light-dark(#e06c8c,#a84a66)}
+.dv-text{fill:light-dark(#3b4250,#c9ced6);font-family:"Inter Variable","Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:13px}
+.dv-text-strong{fill:light-dark(#1f2430,#eef0f3);font-family:"Inter Variable","Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:14px;font-weight:600}
+.dv-text-small{fill:light-dark(#5b6270,#a3a8b2);font-family:"Inter Variable","Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:11px;font-style:italic}
+.dv-num{fill:light-dark(#2f5ea8,#cfdffb);font-family:"Inter Variable","Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700}
+</style></defs>
+  <rect class="dv-tile" x="66" y="8" width="92" height="92" rx="14" stroke-width="1.5"/><g transform="translate(78 22) scale(1)"><ellipse class="dv-mark" cx="26" cy="16" rx="14" ry="5" stroke-width="2.5"/><path class="dv-mark" d="M12 16 V44 C12 47 18 49 26 49 C34 49 40 47 40 44 V16" stroke-width="2.5"/><path class="dv-sub" d="M12 26 C12 29 18 31 26 31 C34 31 40 29 40 26 M12 36 C12 39 18 41 26 41 C34 41 40 39 40 36" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path class="dv-ink" d="M44 40 H56 M51 35 L56 40 L51 45" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g><text class="dv-text" x="112" y="124" text-anchor="middle">Data source</text><rect class="dv-tile" x="170" y="8" width="92" height="92" rx="14" stroke-width="1.5"/><g transform="translate(182 22) scale(1)"><rect class="dv-sub-box" x="10" y="8" width="40" height="48" rx="5" stroke-width="2.5"/><path class="dv-line" d="M17 20 H43 M17 28 H39 M17 36 H43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle class="dv-ink-fill" cx="48" cy="46" r="10"/><path d="M48 45 V51" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="48" cy="40.5" r="1.8" fill="#fff"/></g><text class="dv-text" x="216" y="124" text-anchor="middle">Disclaimer</text><rect class="dv-tile" x="274" y="8" width="92" height="92" rx="14" stroke-width="1.5"/><g transform="translate(286 22) scale(1)"><rect class="dv-sub-box" x="8" y="10" width="48" height="44" rx="5" stroke-width="2.5"/><path class="dv-ink" d="M15 21 H40" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path class="dv-line" d="M15 32 H49 M15 40 H45 M15 48 H34" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g><text class="dv-text" x="320" y="124" text-anchor="middle">Description</text><rect class="dv-tile" x="378" y="8" width="92" height="92" rx="14" stroke-width="1.5"/><g transform="translate(390 22) scale(1)"><circle class="dv-mark" cx="32" cy="32" r="21" stroke-width="2.5"/><path class="dv-ink" d="M32 20 V32 L41 38" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path class="dv-ink" d="M52 14 V22 H44" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g><text class="dv-text" x="424" y="124" text-anchor="middle">Update info</text><rect class="dv-tile" x="482" y="8" width="92" height="92" rx="14" stroke-width="1.5"/><g transform="translate(494 22) scale(1)"><path class="dv-sub" d="M8 54 H58" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path class="dv-ink" d="M8 46 L20 40 L30 44 L42 26 L56 32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle class="dv-ink-fill" cx="42" cy="26" r="3.5"/><path class="dv-ink" d="M42 20 V14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect class="dv-mark" x="22" y="4" width="34" height="11" rx="4" stroke-width="2"/><path class="dv-ink" d="M27 9.5 H48" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g><text class="dv-text" x="528" y="124" text-anchor="middle">Annotations</text>
+</svg>
