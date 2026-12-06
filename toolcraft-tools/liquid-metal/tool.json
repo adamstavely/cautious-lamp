@@ -1,0 +1,13 @@
+{
+  "id": "liquid-metal",
+  "title": "Liquid metal",
+  "body": "Chrome and liquid-metal materials on 3D models and stickers, exported as images or video.",
+  "art": "tools/box-shadow-generator",
+  "status": "official",
+  "upstream": {
+    "repository": "https://github.com/pixel-point/toolcraft",
+    "path": "examples/liquid-metal",
+    "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+    "license": "MIT"
+  }
+}

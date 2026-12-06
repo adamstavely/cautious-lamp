@@ -1,0 +1,13 @@
+{
+  "id": "mesh-gradient",
+  "title": "Mesh gradient",
+  "body": "Paint smooth mesh gradients from color points, then export PNG, SVG or video.",
+  "art": "tools/gradient-generator",
+  "status": "official",
+  "upstream": {
+    "repository": "https://github.com/pixel-point/toolcraft",
+    "path": "examples/mesh-gradient",
+    "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+    "license": "MIT"
+  }
+}

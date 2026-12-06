@@ -1,0 +1,13 @@
+{
+  "id": "fine-details",
+  "title": "Fine details",
+  "body": "A configurable website section with a prompt box and typography, from Recraft.",
+  "art": "tools/documentation-generator",
+  "status": "official",
+  "upstream": {
+    "repository": "https://github.com/pixel-point/toolcraft",
+    "path": "examples/fine-details",
+    "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "brick-mosaic",
+  "title": "Brick mosaic",
+  "body": "Turn an image into a mosaic of toy bricks, with studs, lighting and tone.",
+  "art": "tools/image-compressor",
+  "status": "official",
+  "upstream": {
+    "repository": "https://github.com/pixel-point/toolcraft",
+    "path": "examples/brick-mosaic",
+    "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+    "license": "MIT"
+  }
+}

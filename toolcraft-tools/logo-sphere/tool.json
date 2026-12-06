@@ -1,0 +1,13 @@
+{
+  "id": "logo-sphere",
+  "title": "Logo sphere",
+  "body": "Arrange logos and images on a rotating sphere, then export PNG or SVG.",
+  "art": "tools/badge-generator",
+  "status": "official",
+  "upstream": {
+    "repository": "https://github.com/pixel-point/toolcraft",
+    "path": "examples/logo-sphere",
+    "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+    "license": "MIT"
+  }
+}

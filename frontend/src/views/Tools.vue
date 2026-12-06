@@ -13,6 +13,27 @@
       </div>
     </PageSection>
 
+    <PageSection title="Toolcraft tools" description="Creative tools built with Toolcraft. Each one opens in a new tab." divided>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+        <UiCard
+          v-for="tool in toolcraftTools"
+          :key="tool.id"
+          :href="built[tool.id] === false ? null : toolUrl(tool)"
+          external
+          :title="tool.title"
+          :spot="tool.art"
+          compact
+        >
+          {{ tool.body }}
+          <template #footer>
+            <span v-if="built[tool.id] === false" class="toolcraft-missing">Not built yet: run npm run tools:build, then reload.</span>
+            <ToolcraftCredit v-else :credit="tool.credit" compact />
+          </template>
+        </UiCard>
+      </div>
+      <ToolcraftCredit v-if="credit" class="mt-4" :credit="credit" />
+    </PageSection>
+
     <PageSection title="All tools" description="Everything for color, type, layout, content, images and code." divided>
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
         <UiCard v-for="tool in tools" :key="tool.to" :to="tool.to" :title="tool.title" :spot="tool.art" compact>{{ tool.body }}</UiCard>
@@ -22,11 +43,23 @@
 </template>
 
 <script setup>
-import { ref, watch } from 'vue';
+import { onMounted, reactive, ref, watch } from 'vue';
 import { useRoute } from 'vue-router';
+import ToolcraftCredit from '../components/toolcraft/ToolcraftCredit.vue';
 import { PageHero, PageSection, PageShell, UiCard, UiLinkRow } from '../components/ui';
+import { isToolBuilt, toolcraftCredit, toolcraftTools, toolUrl } from '../services/toolcraftTools.js';
 
 const route = useRoute();
+
+// Toolcraft tools open in a new tab; a tool that isn't built would open a 404,
+// so its card says so instead of linking.
+const credit = toolcraftCredit();
+const built = reactive({});
+onMounted(() => {
+  toolcraftTools.forEach(async (tool) => {
+    built[tool.id] = await isToolBuilt(tool);
+  });
+});
 
 // /tools/references/* shows that reference document in place of the page
 const docLink = ref(null);
@@ -72,3 +105,9 @@ const popularPaths = [
 ];
 const popular = popularPaths.map((path) => tools.find((tool) => tool.to === path));
 </script>
+
+<style scoped>
+.toolcraft-missing {
+  @apply text-xs text-ink-secondary;
+}
+</style>

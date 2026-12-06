@@ -1,0 +1,13 @@
+{
+  "id": "mesh-fx",
+  "title": "Mesh FX",
+  "body": "Render a 3D model as ASCII, dither or brick art with bloom, blur and color effects.",
+  "art": "tools/html-escaper",
+  "status": "official",
+  "upstream": {
+    "repository": "https://github.com/pixel-point/toolcraft",
+    "path": "examples/mesh-fx",
+    "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "hero",
+  "title": "Hero",
+  "body": "A configurable hero section with a projected image gallery, from Recraft.",
+  "art": "tools/documentation-generator",
+  "status": "official",
+  "upstream": {
+    "repository": "https://github.com/pixel-point/toolcraft",
+    "path": "examples/hero",
+    "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+    "license": "MIT"
+  }
+}

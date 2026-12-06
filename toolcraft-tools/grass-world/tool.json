@@ -1,0 +1,13 @@
+{
+  "id": "grass-world",
+  "title": "Grass world",
+  "body": "A 3D lawn of grass that moves in the wind, with terrain and lighting.",
+  "art": "tools/map-maker",
+  "status": "official",
+  "upstream": {
+    "repository": "https://github.com/pixel-point/toolcraft",
+    "path": "examples/grass-world",
+    "commit": "2aed6a0490ed26ad9bd4c6c9b7c7b95a216e20d4",
+    "license": "MIT"
+  }
+}
