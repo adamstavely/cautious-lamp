@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 168" width="640" height="168">
+  <title>The dashboard design process: stage 0 context, then data, structure, visual representations, page layout, screenspace and interaction, iterating back as needed.</title>
+  <defs><style>
+.dv-tile{fill:light-dark(#ffffff,#2a2a2e);stroke:light-dark(#e4e7ec,rgba(255,255,255,0.1))}
+.dv-panel{fill:light-dark(#f7f8fa,#232327);stroke:light-dark(#e4e7ec,rgba(255,255,255,0.1))}
+.dv-line{stroke:light-dark(#e6e9ee,#44464d)}
+.dv-line-fill{fill:light-dark(#e6e9ee,#44464d)}
+.dv-sub{stroke:light-dark(#c9ced6,#5c5f67)}
+.dv-sub-fill{fill:light-dark(#c9ced6,#5c5f67)}
+.dv-sub-box{fill:light-dark(#ffffff,#2a2a2e);stroke:light-dark(#c9ced6,#5c5f67)}
+.dv-mark{fill:light-dark(#dce8fb,#263a5c);stroke:light-dark(#8fb0e8,#6f93d1)}
+.dv-mark-fill{fill:light-dark(#dce8fb,#263a5c)}
+.dv-ink{stroke:light-dark(#2f5ea8,#cfdffb)}
+.dv-ink-fill{fill:light-dark(#2f5ea8,#cfdffb)}
+.dv-ink-box{fill:light-dark(#ffffff,#2a2a2e);stroke:light-dark(#2f5ea8,#cfdffb)}
+.dv-paper{fill:light-dark(#ffffff,#2a2a2e)}
+.dv-h2{fill:light-dark(#6e56cf,#b4a5f5)}
+.dv-h3{fill:light-dark(#d6409f,#f19cc9)}
+.dv-h4{fill:light-dark(#1f9aa8,#7fd6df)}
+.dv-good{fill:light-dark(#2f9e5a,#6fd39a)}
+.dv-warn{fill:light-dark(#d68a1f,#f2c06b)}
+.dv-bad{fill:light-dark(#d64545,#f08a8a)}
+.dv-warm-a{stop-color:light-dark(#f6b26b,#b8743a)}
+.dv-warm-b{stop-color:light-dark(#e06c8c,#a84a66)}
+.dv-text{fill:light-dark(#3b4250,#c9ced6);font-family:"Inter Variable","Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:13px}
+.dv-text-strong{fill:light-dark(#1f2430,#eef0f3);font-family:"Inter Variable","Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:14px;font-weight:600}
+.dv-text-small{fill:light-dark(#5b6270,#a3a8b2);font-family:"Inter Variable","Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:11px;font-style:italic}
+.dv-num{fill:light-dark(#2f5ea8,#cfdffb);font-family:"Inter Variable","Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700}
+</style></defs>
+  <path class="dv-sub" d="M62.857142857142854 40 H577.1428571428571" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path class="dv-ink" d="M577.1428571428571 96 C577.1428571428571 130 547.1428571428571 136 320 136 C92.85714285714286 136 62.857142857142854 130 62.857142857142854 98" stroke-width="2" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path class="dv-ink" d="M56.857142857142854 106 L62.857142857142854 96 L68.85714285714286 106" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><text class="dv-text-small" x="320" y="158" text-anchor="middle">iterate: revisit earlier stages as decisions change</text><circle class="dv-mark" cx="62.857142857142854" cy="40" r="20" stroke-width="2.5"/><text class="dv-num" x="62.857142857142854" y="47" font-size="18" text-anchor="middle">0</text><text class="dv-text" x="62.857142857142854" y="80" text-anchor="middle">Context</text><circle class="dv-ink-box" cx="148.57142857142856" cy="40" r="20" stroke-width="2.5"/><text class="dv-num" x="148.57142857142856" y="47" font-size="18" text-anchor="middle">1</text><text class="dv-text" x="148.57142857142856" y="80" text-anchor="middle">Data</text><circle class="dv-ink-box" cx="234.28571428571428" cy="40" r="20" stroke-width="2.5"/><text class="dv-num" x="234.28571428571428" y="47" font-size="18" text-anchor="middle">2</text><text class="dv-text" x="234.28571428571428" y="80" text-anchor="middle">Structure</text><circle class="dv-ink-box" cx="319.99999999999994" cy="40" r="20" stroke-width="2.5"/><text class="dv-num" x="319.99999999999994" y="47" font-size="18" text-anchor="middle">3</text><text class="dv-text" x="319.99999999999994" y="80" text-anchor="middle">Visuals</text><circle class="dv-ink-box" cx="405.71428571428567" cy="40" r="20" stroke-width="2.5"/><text class="dv-num" x="405.71428571428567" y="47" font-size="18" text-anchor="middle">4</text><text class="dv-text" x="405.71428571428567" y="80" text-anchor="middle">Layout</text><circle class="dv-ink-box" cx="491.4285714285714" cy="40" r="20" stroke-width="2.5"/><text class="dv-num" x="491.4285714285714" y="47" font-size="18" text-anchor="middle">5</text><text class="dv-text" x="491.4285714285714" y="80" text-anchor="middle">Screenspace</text><circle class="dv-ink-box" cx="577.1428571428571" cy="40" r="20" stroke-width="2.5"/><text class="dv-num" x="577.1428571428571" y="47" font-size="18" text-anchor="middle">6</text><text class="dv-text" x="577.1428571428571" y="80" text-anchor="middle">Interaction</text>
+</svg>

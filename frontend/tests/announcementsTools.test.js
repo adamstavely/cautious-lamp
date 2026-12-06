@@ -121,7 +121,7 @@ describe('MarkdownViewer', () => {
     page = await mountView(viewer('/data-viz/dashboard-design'));
     await flush();
     const h1s = [...document.querySelectorAll('h1')];
-    expect(h1s.map((el) => el.textContent.trim())).toEqual(['Dashboard Design']);
+    expect(h1s.map((el) => el.textContent.trim())).toEqual(['Dashboard Design Process']);
     expect(document.querySelector('.md-prose h1')).toBeNull();
     const tocLinks = [...document.querySelectorAll('.md-toc-link')].map((a) => a.textContent.trim());
     expect(tocLinks).toEqual(['Choosing a type', 'Layout']);

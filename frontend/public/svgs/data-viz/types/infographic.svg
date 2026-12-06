@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <title>Infographic dashboard: pictograms, big numbers and annotations with decoration</title>
+  <defs><style>
+.dv-tile{fill:light-dark(#ffffff,#2a2a2e);stroke:light-dark(#e4e7ec,rgba(255,255,255,0.1))}
+.dv-panel{fill:light-dark(#f7f8fa,#232327);stroke:light-dark(#e4e7ec,rgba(255,255,255,0.1))}
+.dv-line{stroke:light-dark(#e6e9ee,#44464d)}
+.dv-line-fill{fill:light-dark(#e6e9ee,#44464d)}
+.dv-sub{stroke:light-dark(#c9ced6,#5c5f67)}
+.dv-sub-fill{fill:light-dark(#c9ced6,#5c5f67)}
+.dv-sub-box{fill:light-dark(#ffffff,#2a2a2e);stroke:light-dark(#c9ced6,#5c5f67)}
+.dv-mark{fill:light-dark(#dce8fb,#263a5c);stroke:light-dark(#8fb0e8,#6f93d1)}
+.dv-mark-fill{fill:light-dark(#dce8fb,#263a5c)}
+.dv-ink{stroke:light-dark(#2f5ea8,#cfdffb)}
+.dv-ink-fill{fill:light-dark(#2f5ea8,#cfdffb)}
+.dv-ink-box{fill:light-dark(#ffffff,#2a2a2e);stroke:light-dark(#2f5ea8,#cfdffb)}
+.dv-paper{fill:light-dark(#ffffff,#2a2a2e)}
+.dv-h2{fill:light-dark(#6e56cf,#b4a5f5)}
+.dv-h3{fill:light-dark(#d6409f,#f19cc9)}
+.dv-h4{fill:light-dark(#1f9aa8,#7fd6df)}
+.dv-good{fill:light-dark(#2f9e5a,#6fd39a)}
+.dv-warn{fill:light-dark(#d68a1f,#f2c06b)}
+.dv-bad{fill:light-dark(#d64545,#f08a8a)}
+.dv-warm-a{stop-color:light-dark(#f6b26b,#b8743a)}
+.dv-warm-b{stop-color:light-dark(#e06c8c,#a84a66)}
+.dv-text{fill:light-dark(#3b4250,#c9ced6);font-family:"Inter Variable","Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:13px}
+.dv-text-strong{fill:light-dark(#1f2430,#eef0f3);font-family:"Inter Variable","Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:14px;font-weight:600}
+.dv-text-small{fill:light-dark(#5b6270,#a3a8b2);font-family:"Inter Variable","Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:11px;font-style:italic}
+.dv-num{fill:light-dark(#2f5ea8,#cfdffb);font-family:"Inter Variable","Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700}
+</style></defs>
+  <rect class="dv-tile" x="4" y="4" width="312" height="192" rx="14" stroke-width="1.5"/><path class="dv-line" d="M4 26 H316" stroke-width="1.5"/><circle class="dv-line-fill" cx="20" cy="15" r="3.5"/><circle class="dv-line-fill" cx="32" cy="15" r="3.5"/><circle class="dv-line-fill" cx="44" cy="15" r="3.5"/><rect class="dv-mark-fill" x="5" y="27" width="310" height="44"/><path class="dv-ink" d="M24 46 H150" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path class="dv-line" d="M24 60 H124" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle class="dv-mark" cx="270" cy="49" r="16" stroke-width="2"/><path class="dv-ink" d="M262 52 l6 -8 l6 5 l6 -10" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><g class="dv-ink-fill"><circle cx="30" cy="92" r="4.5"/><path d="M24 114 V105 C24 100 26 99 30 99 C34 99 36 100 36 105 V114 Z"/></g><g class="dv-ink-fill"><circle cx="45" cy="92" r="4.5"/><path d="M39 114 V105 C39 100 41 99 45 99 C49 99 51 100 51 105 V114 Z"/></g><g class="dv-ink-fill"><circle cx="60" cy="92" r="4.5"/><path d="M54 114 V105 C54 100 56 99 60 99 C64 99 66 100 66 105 V114 Z"/></g><g class="dv-ink-fill"><circle cx="75" cy="92" r="4.5"/><path d="M69 114 V105 C69 100 71 99 75 99 C79 99 81 100 81 105 V114 Z"/></g><g class="dv-ink-fill"><circle cx="90" cy="92" r="4.5"/><path d="M84 114 V105 C84 100 86 99 90 99 C94 99 96 100 96 105 V114 Z"/></g><g class="dv-ink-fill"><circle cx="105" cy="92" r="4.5"/><path d="M99 114 V105 C99 100 101 99 105 99 C109 99 111 100 111 105 V114 Z"/></g><g class="dv-ink-fill"><circle cx="120" cy="92" r="4.5"/><path d="M114 114 V105 C114 100 116 99 120 99 C124 99 126 100 126 105 V114 Z"/></g><g class="dv-line-fill"><circle cx="135" cy="92" r="4.5"/><path d="M129 114 V105 C129 100 131 99 135 99 C139 99 141 100 141 105 V114 Z"/></g><g class="dv-line-fill"><circle cx="150" cy="92" r="4.5"/><path d="M144 114 V105 C144 100 146 99 150 99 C154 99 156 100 156 105 V114 Z"/></g><g class="dv-line-fill"><circle cx="165" cy="92" r="4.5"/><path d="M159 114 V105 C159 100 161 99 165 99 C169 99 171 100 171 105 V114 Z"/></g><text class="dv-num" x="30" y="148" font-size="26">7 in 10</text><path class="dv-line" d="M30 162 H150" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path class="dv-sub" d="M200 104 C210 90 236 86 254 96" stroke-width="1.5" stroke-dasharray="3 3" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect class="dv-sub-box" x="196" y="104" width="104" height="82" rx="6" stroke-width="1.5"/><path class="dv-mark-fill" d="M206 176 L216 150 L232 160 L250 124 L268 140 L290 116 V176 Z"/><path class="dv-ink" d="M206 176 L222.8 149 L239.6 158 L260.6 125 L290 137" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect class="dv-mark" x="246" y="80" width="56" height="18" rx="6" stroke-width="1.5"/><path class="dv-ink" d="M254 89 H292" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
