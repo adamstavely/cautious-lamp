@@ -4,6 +4,7 @@
 import { nextTick } from 'vue';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import apiClient from '../src/services/api.js';
+import ContributionForm from '../src/components/getting-started/ContributionForm.vue';
 import Contribute from '../src/views/Contribute.vue';
 import { mountView } from './helpers/mountView.js';
 
@@ -61,8 +62,8 @@ afterEach(() => {
   vi.restoreAllMocks();
 });
 
-const open = async () => {
-  page = await mountView(Contribute, { path: '/getting-started/contribute' });
+const open = async (component = ContributionForm) => {
+  page = await mountView(component, { path: '/getting-started/contribute' });
   await flush();
   return page;
 };
@@ -133,6 +134,12 @@ describe('Submitting a contribution', () => {
     page.state.form.files[0].path = 'a.txt';
     await submit();
     expect(document.querySelector('[role="alert"]').textContent).toContain("can't write to acme/design-system");
+  });
+
+  it('is on the Contribute page', async () => {
+    permissions.add('component:create');
+    await open(Contribute);
+    expect(document.querySelector('form')).not.toBeNull();
   });
 
   it('shows no form without component:create', async () => {

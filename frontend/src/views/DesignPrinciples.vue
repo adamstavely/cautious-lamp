@@ -1,39 +1,41 @@
 <template>
   <PageShell>
-    <PageHero
+    <PageHeroPanel
       eyebrow="Getting started"
       title="Design principles"
       lead="The core principles that guide our design decisions and ensure we create extraordinary experiences for all users."
       spot="principles/design-principles"
     />
 
-    <PageSection title="Why they matter">
-      <p class="mission">The user experience of our capabilities directly impacts the success of the mission.</p>
+    <PageSection>
+      <PageStatement label="Why they matter">The user experience of our capabilities directly impacts the success of the mission.</PageStatement>
     </PageSection>
 
     <PageSection title="Our principles" description="Five commitments, and what each one means in practice." divided>
-      <ol class="principles">
-        <li v-for="principle in principles" :key="principle.title" class="principle">
-          <SpotArt :name="principle.art" size="lg" />
-          <div class="min-w-0">
-            <h3 class="principle-title">{{ principle.title }}</h3>
-            <p class="principle-label">What this means</p>
-            <ul class="principle-list">
-              <li v-for="point in principle.points" :key="point">{{ point }}</li>
-            </ul>
-          </div>
-        </li>
+      <ol class="flex flex-col gap-12">
+        <PrincipleSpread
+          v-for="(principle, index) in principles"
+          :key="principle.title"
+          :title="principle.title"
+          :spot="principle.art"
+          :points="principle.points"
+          :count="`${index + 1} of ${principles.length}`"
+          :flip="index % 2 === 1"
+        />
       </ol>
     </PageSection>
 
-    <PageSection title="Explore design themes" description="Actionable themes that expand on these principles and guide day-to-day design decisions." divided>
+    <PageCta title="Put them to work" body="Ten design themes turn these principles into day-to-day practices.">
       <UiButton variant="primary" to="/getting-started/themes" trailing-icon="arrow-right">View design themes</UiButton>
-    </PageSection>
+    </PageCta>
+
+    <PagePager :previous="{ to: '/getting-started/purpose-and-benefits', label: 'Purpose and benefits' }" :next="{ to: '/getting-started/themes', label: 'Design themes' }" />
   </PageShell>
 </template>
 
 <script setup>
-import { PageHero, PageSection, PageShell, SpotArt, UiButton } from '../components/ui';
+import PrincipleSpread from '../components/getting-started/PrincipleSpread.vue';
+import { PageCta, PageHeroPanel, PagePager, PageSection, PageShell, PageStatement, UiButton } from '../components/ui';
 
 const principles = [
   {
@@ -78,24 +80,3 @@ const principles = [
   },
 ];
 </script>
-
-<style scoped>
-.mission {
-  @apply max-w-3xl text-xl md:text-2xl font-semibold leading-snug text-ink-strong;
-}
-.principles {
-  @apply flex flex-col gap-4;
-}
-.principle {
-  @apply flex flex-col sm:flex-row gap-6 rounded-card border border-line bg-surface-raised p-6;
-}
-.principle-title {
-  @apply mb-3 text-xl font-semibold text-ink-strong;
-}
-.principle-label {
-  @apply mb-2 text-sm font-medium text-ink-muted;
-}
-.principle-list {
-  @apply flex flex-col gap-2 pl-5 list-disc leading-relaxed text-ink-secondary;
-}
-</style>

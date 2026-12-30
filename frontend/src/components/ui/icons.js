@@ -277,6 +277,9 @@ import {
   CalendarClock,
   ScanSearch,
   CircleGauge,
+  GitMerge,
+  Hammer,
+  Languages,
 } from 'lucide-vue-next';
 
 export const ICONS = {
@@ -554,6 +557,9 @@ export const ICONS = {
   'calendar-clock': CalendarClock,
   'scan-search': ScanSearch,
   'circle-gauge': CircleGauge,
+  'git-merge': GitMerge,
+  'hammer': Hammer,
+  'languages': Languages,
 };
 
 /**

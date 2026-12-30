@@ -1,6 +1,6 @@
 <template>
   <PageShell>
-    <PageHero
+    <PageHeroPanel
       eyebrow="Getting started"
       title="Design themes"
       lead="Actionable design themes that expand on our principles. They guide day-to-day design decisions and help teams create consistent, user-centered experiences."
@@ -8,38 +8,37 @@
     />
 
     <PageSection title="What a theme is">
-      <p class="intro">
+      <PageLead>
         Design themes are specific, actionable guidelines that expand on our core principles. They provide concrete direction for design decisions,
-        helping teams create experiences that are user-centric, accessible, consistent, and exceptional. Each theme connects to one or more of our
-        design principles and offers practical guidance for implementation.
-      </p>
+        helping teams create experiences that are user-centric, accessible, consistent, and exceptional.
+      </PageLead>
     </PageSection>
 
-    <PageSection v-for="group in groups" :key="group.title" :title="group.title" :description="group.principle" divided>
-      <div class="grid md:grid-cols-2 gap-4">
-        <UiCard v-for="theme in group.themes" :key="theme.title" :title="theme.title">
-          <p class="mb-4">{{ theme.body }}</p>
-          <p class="practices-label">Practices</p>
-          <ul class="practices">
-            <li v-for="practice in theme.practices" :key="practice">{{ practice }}</li>
-          </ul>
-        </UiCard>
-      </div>
+    <PageSection title="Ten themes at a glance" description="Two for every principle. Open one for its practices." divided>
+      <ul class="flex flex-col gap-4">
+        <ThemeRow v-for="(group, index) in groups" :key="group.title" v-bind="group" :open="index === 0" />
+      </ul>
     </PageSection>
 
-    <PageSection title="Built on design principles" description="These themes expand on our core design principles. Review the principles that guide all our design decisions." divided>
-      <UiButton variant="primary" to="/getting-started/principles" trailing-icon="arrow-right">View design principles</UiButton>
-    </PageSection>
+    <PageSources :sources="sources" />
+
+    <PagePager :previous="{ to: '/getting-started/principles', label: 'Design principles' }" :next="{ to: '/getting-started/quick-start', label: 'Quick start' }" />
   </PageShell>
 </template>
 
 <script setup>
-import { PageHero, PageSection, PageShell, UiButton, UiCard } from '../components/ui';
+import ThemeRow from '../components/getting-started/ThemeRow.vue';
+import { PageHeroPanel, PageLead, PagePager, PageSection, PageShell, PageSources } from '../components/ui';
+import { SOURCES } from '../data/sources.js';
+
+// In the order the page cites them
+const sources = [SOURCES.wcag];
 
 const groups = [
   {
-    title: 'User-centric themes',
-    principle: 'From the principle: a user-centric organization.',
+    title: 'User-centric',
+    spot: 'principles/user-centric',
+    principle: 'A user-centric organization',
     themes: [
       {
         title: 'Research-driven design',
@@ -64,8 +63,9 @@ const groups = [
     ],
   },
   {
-    title: 'Data-informed themes',
-    principle: 'From the principle: utilize data-informed design processes.',
+    title: 'Data-informed',
+    spot: 'principles/data-informed',
+    principle: 'Utilize data-informed design processes',
     themes: [
       {
         title: 'Transparent decision-making',
@@ -90,15 +90,16 @@ const groups = [
     ],
   },
   {
-    title: 'Design for all themes',
-    principle: 'From the principle: design for all people and abilities.',
+    title: 'Design for all',
+    spot: 'principles/design-for-all',
+    principle: 'Design for all people and abilities',
     themes: [
       {
         title: 'Accessibility first',
         body: 'Accessibility is not an afterthought. It’s integrated into every stage of the design and development process, ensuring our capabilities work for everyone.',
         practices: [
           'Test with assistive technologies throughout development',
-          'Ensure WCAG 2.1 AA compliance as a minimum standard',
+          { text: 'Ensure WCAG 2.1 AA compliance as a minimum standard', cite: 1 },
           'Design keyboard-accessible interfaces',
           'Provide alternative text, captions, and transcripts',
           'Use semantic HTML and ARIA attributes appropriately',
@@ -118,8 +119,9 @@ const groups = [
     ],
   },
   {
-    title: 'Consistent, integrated themes',
-    principle: 'From the principle: create consistent, integrated experiences.',
+    title: 'Consistent, integrated',
+    spot: 'principles/consistent-and-integrated',
+    principle: 'Create consistent, integrated experiences',
     themes: [
       {
         title: 'Cross-organizational collaboration',
@@ -145,8 +147,9 @@ const groups = [
     ],
   },
   {
-    title: 'Raise expectations themes',
-    principle: 'From the principle: raise the expectation for digital capabilities.',
+    title: 'Raise expectations',
+    spot: 'principles/raise-expectations',
+    principle: 'Raise the expectation for digital capabilities',
     themes: [
       {
         title: 'Exceptional experiences',
@@ -174,15 +177,3 @@ const groups = [
   },
 ];
 </script>
-
-<style scoped>
-.intro {
-  @apply max-w-3xl text-lg leading-relaxed text-ink-secondary;
-}
-.practices-label {
-  @apply mb-2 font-medium text-ink-muted;
-}
-.practices {
-  @apply flex flex-col gap-1.5 pl-5 list-disc;
-}
-</style>

@@ -1,90 +1,81 @@
 <template>
   <PageShell>
-    <PageHero
+    <PageHeroPanel
       :back="{ to: '/getting-started', label: 'Getting started' }"
       title="Installation"
       lead="Install and configure the design system in your project. Choose the installation method that works best for your stack."
       spot="site/installation"
     />
 
-    <PageSection title="Install the package" description="Use a package manager, or a CDN for quick prototypes.">
-      <UiTabs v-model="method" :tabs="methods" label="Installation method">
-        <template #npm>
-          <div class="stack">
-            <p class="text-ink-secondary">Install the design system package using npm:</p>
-            <UiCodeBlock label="npm" code="npm install @design-system/core" />
-            <p class="text-sm text-ink-muted">This will install the latest stable version of the design system.</p>
-          </div>
-        </template>
-        <template #yarn>
-          <div class="stack">
-            <p class="text-ink-secondary">Install using Yarn:</p>
-            <UiCodeBlock label="Yarn" code="yarn add @design-system/core" />
-          </div>
-        </template>
-        <template #cdn>
-          <div class="stack">
-            <p class="text-ink-secondary">For quick prototyping or if you're not using a package manager, you can include the design system via CDN:</p>
-            <UiCodeBlock label="HTML" :code="cdnCode" />
-            <UiCallout tone="warning">CDN installation is not recommended for production applications.</UiCallout>
-          </div>
-        </template>
-      </UiTabs>
+    <PageSection title="Which way in?" description="Pick one, then copy and run it.">
+      <ul class="grid lg:grid-cols-3 gap-4">
+        <MethodCard v-for="method in methods" :key="method.title" v-bind="method" />
+      </ul>
     </PageSection>
 
-    <PageSection title="Framework-specific installation" description="Packages and setup for Vue, React and Angular." divided>
-      <UiTabs v-model="framework" :tabs="frameworks" label="Framework">
-        <template v-for="item in frameworks" :key="item.value" #[item.value]>
-          <div class="stack">
-            <UiCodeBlock label="Install" :code="item.install" />
-            <UiCodeBlock :label="item.setupLabel" :code="item.setup" />
-          </div>
-        </template>
-      </UiTabs>
+    <PageSection title="Then add your framework" description="Each framework has its own package." divided>
+      <UiTable caption="Install command and first step for each framework" bordered>
+        <thead>
+          <tr>
+            <th scope="col">Framework</th>
+            <th scope="col">Install</th>
+            <th scope="col">Then</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr v-for="item in frameworks" :key="item.value">
+            <th scope="row">{{ item.label }}</th>
+            <td><UiCode>{{ item.install }}</UiCode></td>
+            <td>{{ item.next }}</td>
+          </tr>
+        </tbody>
+      </UiTable>
+      <div class="mt-8">
+        <UiTabs v-model="framework" :tabs="frameworks" label="Framework">
+          <template v-for="item in frameworks" :key="item.value" #[item.value]>
+            <div class="flex flex-col gap-4">
+              <UiCodeBlock label="Install" :code="item.install" />
+              <UiCodeBlock :label="item.setupLabel" :code="item.setup" />
+            </div>
+          </template>
+        </UiTabs>
+      </div>
     </PageSection>
 
     <PageSection title="Configuration" description="After installation, you may need to configure the design system for your project." divided>
-      <div class="stack max-w-3xl">
-        <p class="text-ink-secondary">Common configuration options include:</p>
-        <ul class="bullets">
-          <li>Theme customization (colors, typography, spacing)</li>
-          <li>Component default props and variants</li>
-          <li>Internationalization (i18n) settings</li>
-          <li>Accessibility preferences</li>
-          <li>Build and bundling configuration</li>
-        </ul>
-        <p class="text-sm text-ink-secondary">
-          See the
-          <UiLink to="/getting-started/best-practices">best practices</UiLink>
-          guide for detailed configuration examples.
-        </p>
-      </div>
+      <ul class="grid sm:grid-cols-2 lg:grid-cols-5 gap-3">
+        <UiFeature v-for="option in options" :key="option.title" :title="option.title" :body="option.body" :icon="option.icon" card />
+      </ul>
+      <p class="mt-5"><UiLink to="/getting-started/best-practices" arrow>Configuration examples in best practices</UiLink></p>
     </PageSection>
 
     <PageSection title="Troubleshooting" divided>
-      <template #actions>
-        <UiButton to="/getting-started/support" icon="life-buoy">Contact support</UiButton>
-      </template>
-      <div class="grid md:grid-cols-3 gap-4">
-        <UiCard v-for="issue in issues" :key="issue.title" :title="issue.title" compact>{{ issue.body }}</UiCard>
-      </div>
+      <UiPanel flush>
+        <UiDisclosure v-for="(issue, index) in issues" :key="issue.title" :title="issue.title" :open="index === 0">{{ issue.body }}</UiDisclosure>
+        <template #footer>
+          <span class="text-sm">Problem not here?</span>
+          <UiLink to="/getting-started/support" arrow>Contact support</UiLink>
+        </template>
+      </UiPanel>
     </PageSection>
+
+    <PagePager :previous="{ to: '/getting-started/quick-start', label: 'Quick start' }" :next="{ to: '/getting-started/best-practices', label: 'Best practices' }" />
   </PageShell>
 </template>
 
 <script setup>
 import { ref } from 'vue';
-import { PageHero, PageSection, PageShell, UiButton, UiCallout, UiCard, UiCodeBlock, UiLink, UiTabs } from '../components/ui';
-
-const method = ref('npm');
-const methods = [
-  { value: 'npm', label: 'npm' },
-  { value: 'yarn', label: 'Yarn' },
-  { value: 'cdn', label: 'CDN' },
-];
+import MethodCard from '../components/getting-started/MethodCard.vue';
+import { PageHeroPanel, PagePager, PageSection, PageShell, UiCode, UiCodeBlock, UiDisclosure, UiFeature, UiLink, UiPanel, UiTable, UiTabs } from '../components/ui';
 
 const cdnCode = `<link rel="stylesheet" href="https://cdn.design-system.com/core/latest/styles.css">
 <script src="https://cdn.design-system.com/core/latest/index.js"><\/script>`;
+
+const methods = [
+  { title: 'npm', icon: 'terminal', body: 'Installs the latest stable version.', note: 'Recommended for most projects.', label: 'Terminal', code: 'npm install @design-system/core' },
+  { title: 'Yarn', icon: 'package', body: 'The same package.', note: 'For projects already on Yarn.', label: 'Terminal', code: 'yarn add @design-system/core' },
+  { title: 'CDN', icon: 'globe', body: 'For quick prototypes, with no build step.', note: 'Not recommended for production.', label: 'HTML', code: cdnCode },
+];
 
 const framework = ref('vue');
 const frameworks = [
@@ -92,6 +83,7 @@ const frameworks = [
     value: 'vue',
     label: 'Vue',
     install: 'npm install @design-system/vue',
+    next: 'Call app.use(DesignSystem) in main.js',
     setupLabel: 'main.js',
     setup: `import { createApp } from 'vue';
 import DesignSystem from '@design-system/vue';
@@ -105,6 +97,7 @@ app.mount('#app');`,
     value: 'react',
     label: 'React',
     install: 'npm install @design-system/react',
+    next: 'Import components where you use them',
     setupLabel: 'JSX',
     setup: `import { Button } from '@design-system/react';
 
@@ -114,6 +107,7 @@ app.mount('#app');`,
     value: 'angular',
     label: 'Angular',
     install: 'npm install @design-system/angular',
+    next: 'Add DesignSystemModule to your imports',
     setupLabel: 'app.module.ts',
     setup: `import { NgModule } from '@angular/core';
 import { DesignSystemModule } from '@design-system/angular';
@@ -123,18 +117,17 @@ export class AppModule {}`,
   },
 ];
 
+const options = [
+  { title: 'Theme', icon: 'palette', body: 'Colors, typography, spacing' },
+  { title: 'Defaults', icon: 'sliders-horizontal', body: 'Component props and variants' },
+  { title: 'Language', icon: 'languages', body: 'Internationalization (i18n) settings' },
+  { title: 'Accessibility', icon: 'accessibility', body: 'Accessibility preferences' },
+  { title: 'Build', icon: 'package', body: 'Build and bundling configuration' },
+];
+
 const issues = [
   { title: 'Installation fails', body: "Ensure you're using a compatible Node.js version (v16 or higher). Clear your node_modules and package-lock.json, then reinstall." },
   { title: 'Components not rendering', body: "Verify that you've imported the CSS stylesheet. Check that your build process includes the design system assets." },
   { title: 'Type errors (TypeScript)', body: 'Ensure TypeScript definitions are installed. The design system includes built-in TypeScript support.' },
 ];
 </script>
-
-<style scoped>
-.stack {
-  @apply flex flex-col gap-4;
-}
-.bullets {
-  @apply flex flex-col gap-2 pl-5 list-disc text-ink-secondary marker:text-ink-muted;
-}
-</style>

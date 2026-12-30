@@ -41,6 +41,16 @@ In `<style scoped>`, use `@apply` with the same names, or `var(--tc-…)` / `var
 | `PageShell` | Every page's frame: docs drawer, breadcrumbs, scrolling body. `width="default \| wide \| full"`. Replaces the `DocumentationDrawer` + `margin-left` + `Breadcrumbs` + `MarkdownViewer` scaffolding (index pages that drive the reference doc from the route use `v-model:doc-link`, see `Tools.vue`). |
 | `PageHero` | Title block: `eyebrow` (or `back="{ to, label }"` on tool and detail pages), `title`, `lead`, `spot`, `size="page \| tool"`, `#actions` slot |
 | `PageSection` | A section with `title`, `description`, `#actions`; `divided` on every section after the first |
+| `PageHeroPanel` | The top of a guide: the guidance site's blue panel with the blueprint grid. Same props as `PageHero` (no `size`) |
+| `PageStatement`, `PageLead` | The one sentence a page rests on, and an opening paragraph |
+| `UiCite`, `PageSources` | A numbered citation, and the Sources section it links to. Anything taken from published work needs both; sources are in `src/data/sources.js` |
+| `PageCta`, `PagePager` | A page's closing panel with its buttons, and previous and next links |
+| `UiGridPanel` | The blue graph-paper panel behind a drawing |
+| `UiRoute`, `UiStep` | Four or five stops along a line, and one numbered step of instructions (`#aside` for its code) |
+| `UiFeature` | One point in a set: a spot or icon, a title and a sentence. Not a link (that's `UiCard`) |
+| `UiDoDont` | An example to follow or avoid, with the reason |
+| `UiDisclosure` | A question or topic that opens in place |
+| `UiBullets`, `UiLinkList`, `UiNumber`, `UiIconTile` | Plain bullets, a short list of pages, a number in a disc, an icon on a tile |
 | `SpotArt` | An illustration: `name="folder/name"`, `size="xs \| sm \| md \| lg \| xl \| hero"` |
 | `UiCard`, `UiLinkRow` | Link cards with a spot (grids), and compact link rows (shortlists) |
 | `UiPanel` | A bordered container with `title`, `description`, `#actions`, `#footer`; `flush` for tables |
@@ -66,6 +76,8 @@ In `<style scoped>`, use `@apply` with the same names, or `var(--tc-…)` / `var
 | `UiMeter` | A bar for a value out of a maximum: shares, scores, budgets (`label` makes it a meter; `marker` for a threshold) |
 | `UiFileDropZone` | Drop area and file picker, with the chosen file's name and size |
 | `UiRadioChoices`, `UiChoiceCards` | Radio groups for longer options: plain rows, or cards with an icon and a description |
+
+Drawn examples for the Getting started pages (annotated screens, device frames) are in `src/components/getting-started`. Example controls are real ones inside `DemoScreen`, which keeps them out of the tab order and describes the picture for screen readers.
 
 If a page needs something the kit doesn't have and it will recur, add a component to `src/components/ui` (tokens only, documented at the top, exported from `index.js`). Don't hand-build it in the page.
 

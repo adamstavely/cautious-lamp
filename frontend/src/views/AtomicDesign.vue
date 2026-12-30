@@ -1,80 +1,48 @@
 <template>
   <PageShell>
-    <PageHero
+    <PageHeroPanel
       :back="{ to: '/getting-started', label: 'Getting started' }"
       title="Atomic design"
       lead="Build interfaces systematically using atomic design principles. Create reusable components from the smallest atoms to complete page templates."
       spot="site/atomic-design"
     />
 
-    <PageSection title="Understanding atomic design" description="Atomic design is a methodology for creating design systems. It breaks interfaces down into fundamental building blocks that can be combined to create more complex components.">
-      <ul class="foundation-grid">
-        <li v-for="item in principles" :key="item.title">
-          <UiCard :title="item.title" class="h-full">
-            <template #media>
-              <span class="foundation-icon"><AppIcon :name="item.icon" /></span>
-            </template>
-            {{ item.body }}
-          </UiCard>
-        </li>
-      </ul>
+    <PageSection title="What it is">
+      <PageLead>
+        Atomic design is a methodology for creating design systems.<UiCite :number="1" /> It breaks interfaces down into fundamental building blocks that can be combined to
+        create more complex components.
+      </PageLead>
     </PageSection>
 
-    <PageSection title="More foundations" description="The other principles the design system is built on." divided>
-      <div class="foundation-links">
-        <UiLinkRow v-for="page in otherFoundations" :key="page.to" :to="page.to" :title="page.title" :body="page.body" :spot="page.spot" />
-      </div>
+    <PageSection title="Anatomy of a page" description="Every level is present in one finished screen." divided>
+      <AnnotatedScreen
+        :notes="levels"
+        description="A Reports page. Its Search button is an atom, the search field with its button is a molecule, the header holding navigation and search is an organism, the layout of header, filters and results is a template, and the finished screen is a page."
+      >
+        <PageAnatomy />
+      </AnnotatedScreen>
     </PageSection>
+
+    <MoreFoundations />
+    <PageSources :sources="sources" />
   </PageShell>
 </template>
 
 <script setup>
-import { PageHero, PageSection, PageShell, UiCard, UiLinkRow } from '../components/ui';
+import AnnotatedScreen from '../components/getting-started/AnnotatedScreen.vue';
+import MoreFoundations from '../components/getting-started/MoreFoundations.vue';
+import PageAnatomy from '../components/getting-started/PageAnatomy.vue';
+import { PageHeroPanel, PageLead, PageSection, PageShell, PageSources, UiCite } from '../components/ui';
+import { SOURCES } from '../data/sources.js';
 
-const principles = [
-  {
-    title: 'Atoms',
-    icon: 'atom',
-    body: 'The smallest building blocks of our design system. These include buttons, inputs, labels, and other basic HTML elements that cannot be broken down further.',
-  },
-  {
-    title: 'Molecules',
-    icon: 'shapes',
-    body: 'Simple combinations of atoms that form functional units. Examples include form fields with labels, search bars, and navigation items.',
-  },
-  {
-    title: 'Organisms',
-    icon: 'blocks',
-    body: 'Complex components made from molecules and atoms. These include headers, forms, card groups, and other substantial interface sections.',
-  },
-  {
-    title: 'Templates',
-    icon: 'layout-template',
-    body: 'Page-level objects that combine organisms to create the structure of a page. Templates focus on content structure rather than final content.',
-  },
-  {
-    title: 'Pages',
-    icon: 'app-window',
-    body: 'Specific instances of templates with real content. Pages are what users interact with and are essential for testing the effectiveness of the design system.',
-  },
-];
+// In the order the page cites them
+const sources = [SOURCES.atomicDesign];
 
-const otherFoundations = [
-  { title: 'Building trust', to: '/getting-started/foundations/building-trust', spot: 'site/building-trust', body: 'Earn trust with consistent, clear, reliable interactions.' },
-  { title: 'Responsiveness', to: '/getting-started/foundations/responsiveness', spot: 'site/responsiveness', body: 'Adapt layouts to every device and screen size.' },
-  { title: 'Usability', to: '/getting-started/foundations/usability', spot: 'research/usability', body: 'Make interfaces easy to learn, efficient and satisfying.' },
-  { title: 'Writing and content', to: '/getting-started/foundations/writing-content', spot: 'site/writing-content', body: 'Write clear, concise copy that guides users.' },
+const levels = [
+  { title: 'Atoms', body: 'The smallest building blocks: buttons, inputs, labels, and other basic HTML elements that can’t be broken down further.', here: 'the Search button.' },
+  { title: 'Molecules', body: 'Simple combinations of atoms that form functional units, such as form fields with labels, search bars, and navigation items.', here: 'the field and its button, working together.' },
+  { title: 'Organisms', body: 'Complex components made from molecules and atoms: headers, forms, card groups, and other substantial interface sections.', here: 'the header, with navigation and search.' },
+  { title: 'Templates', body: 'Page-level objects that combine organisms to create the structure of a page. They focus on content structure rather than final content.', here: 'where the header, filters and results sit.' },
+  { title: 'Pages', body: 'Specific instances of templates with real content. Pages are what users interact with, and where you test how well the design system works.', here: 'the finished screen, with real reports in it.' },
 ];
 </script>
-
-<style scoped>
-.foundation-grid {
-  @apply grid gap-4 sm:grid-cols-2 lg:grid-cols-3;
-}
-.foundation-icon {
-  @apply inline-flex items-center justify-center w-10 h-10 mb-4 rounded-control bg-accent-subtle text-accent-text text-xl;
-}
-.foundation-links {
-  @apply grid gap-x-8 gap-y-4 sm:grid-cols-2;
-}
-</style>

@@ -1,75 +1,73 @@
 <template>
   <PageShell>
-    <PageHero
+    <PageHeroPanel
       :back="{ to: '/getting-started', label: 'Getting started' }"
       title="Responsiveness"
       lead="Create interfaces that adapt seamlessly across all devices and screen sizes. Our responsive design system ensures optimal experiences from mobile to desktop."
       spot="site/responsiveness"
     />
 
-    <PageSection title="Responsive design principles" description="Responsive design ensures your interface works beautifully across all devices. Our design system provides breakpoints, flexible layouts, and adaptive components.">
-      <ul class="foundation-grid">
-        <li v-for="item in principles" :key="item.title">
-          <UiCard :title="item.title" class="h-full">
-            <template #media>
-              <span class="foundation-icon"><AppIcon :name="item.icon" /></span>
-            </template>
-            {{ item.body }}
-          </UiCard>
-        </li>
+    <PageSection title="One screen, three devices" description="The same page of reports, laid out for the space it has.">
+      <UiGridPanel>
+        <ul class="grid sm:grid-cols-12 items-end gap-6">
+          <DeviceFrame v-for="device in devices" :key="device.title" v-bind="device" />
+        </ul>
+      </UiGridPanel>
+    </PageSection>
+
+    <PageSection title="How we get there" divided>
+      <template #description>Four principles behind every responsive layout.<UiCite :number="1" /></template>
+      <ul class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <UiFeature v-for="item in principles" :key="item.title" :title="item.title" :body="item.body" :icon="item.icon" card />
       </ul>
     </PageSection>
 
-    <PageSection title="More foundations" description="The other principles the design system is built on." divided>
-      <div class="foundation-links">
-        <UiLinkRow v-for="page in otherFoundations" :key="page.to" :to="page.to" :title="page.title" :body="page.body" :spot="page.spot" />
-      </div>
+    <PageSection title="Breakpoints" divided>
+      <template #description>Start with the base layout, then add at each width that needs it.<UiCite :number="2" /></template>
+      <BreakpointTable />
     </PageSection>
+
+    <MoreFoundations />
+    <PageSources :sources="sources" />
   </PageShell>
 </template>
 
 <script setup>
-import { PageHero, PageSection, PageShell, UiCard, UiLinkRow } from '../components/ui';
+import BreakpointTable from '../components/getting-started/BreakpointTable.vue';
+import DeviceFrame from '../components/getting-started/DeviceFrame.vue';
+import MoreFoundations from '../components/getting-started/MoreFoundations.vue';
+import { PageHeroPanel, PageSection, PageShell, PageSources, UiCite, UiFeature, UiGridPanel } from '../components/ui';
+import { SOURCES } from '../data/sources.js';
+
+// In the order the page cites them
+const sources = [SOURCES.responsive, SOURCES.breakpoints];
+
+const devices = [
+  { title: 'Phone', body: 'One column, menu collapsed', columns: 1 },
+  { title: 'Tablet', body: 'Two columns', columns: 2 },
+  { title: 'Desktop', body: 'Three columns', columns: 3 },
+];
 
 const principles = [
   {
     title: 'Mobile-first approach',
     icon: 'smartphone',
-    body: 'Start with mobile designs and progressively enhance for larger screens. This approach ensures core functionality works on all devices and improves performance.',
+    body: 'Start with mobile designs and progressively enhance for larger screens. This ensures core functionality works on all devices and improves performance.',
   },
   {
     title: 'Flexible layouts',
     icon: 'layout-grid',
-    body: 'Use flexible grids and containers that adapt to different screen sizes. Our spacing system and layout components automatically adjust to available space.',
+    body: 'Use flexible grids and containers that adapt to different screen sizes. Our spacing system and layout components adjust to available space.',
   },
   {
     title: 'Breakpoint system',
     icon: 'ruler',
-    body: 'Our standardized breakpoints ensure consistent responsive behavior across all components. Use these breakpoints to create layouts that adapt at key screen sizes.',
+    body: 'Our standardized breakpoints keep responsive behavior consistent across all components. Use them to adapt layouts at key screen sizes.',
   },
   {
     title: 'Touch-friendly interactions',
     icon: 'hand',
-    body: 'Design interactions that work well on touch devices. Ensure buttons and interactive elements are appropriately sized and spaced for touch targets.',
+    body: 'Design interactions that work well on touch devices. Size and space buttons and interactive elements for touch targets.',
   },
 ];
-
-const otherFoundations = [
-  { title: 'Atomic design', to: '/getting-started/foundations/atomic-design', spot: 'site/atomic-design', body: 'Build interfaces from atoms up to full pages.' },
-  { title: 'Building trust', to: '/getting-started/foundations/building-trust', spot: 'site/building-trust', body: 'Earn trust with consistent, clear, reliable interactions.' },
-  { title: 'Usability', to: '/getting-started/foundations/usability', spot: 'research/usability', body: 'Make interfaces easy to learn, efficient and satisfying.' },
-  { title: 'Writing and content', to: '/getting-started/foundations/writing-content', spot: 'site/writing-content', body: 'Write clear, concise copy that guides users.' },
-];
 </script>
-
-<style scoped>
-.foundation-grid {
-  @apply grid gap-4 sm:grid-cols-2;
-}
-.foundation-icon {
-  @apply inline-flex items-center justify-center w-10 h-10 mb-4 rounded-control bg-accent-subtle text-accent-text text-xl;
-}
-.foundation-links {
-  @apply grid gap-x-8 gap-y-4 sm:grid-cols-2;
-}
-</style>

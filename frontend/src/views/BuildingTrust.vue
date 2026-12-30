@@ -1,75 +1,73 @@
 <template>
   <PageShell>
-    <PageHero
+    <PageHeroPanel
       :back="{ to: '/getting-started', label: 'Getting started' }"
       title="Building trust"
       lead="Trust is the foundation of great user experiences. Learn how to build trust through consistent design, clear communication, and reliable interactions."
       spot="site/building-trust"
     />
 
-    <PageSection title="Principles of building trust" description="Trust is earned through consistent, reliable, and transparent interactions. Our design system helps you build trust by providing predictable patterns and clear communication.">
-      <ul class="foundation-grid">
-        <li v-for="item in principles" :key="item.title">
-          <UiCard :title="item.title" class="h-full">
-            <template #media>
-              <span class="foundation-icon"><AppIcon :name="item.icon" /></span>
-            </template>
-            {{ item.body }}
-          </UiCard>
-        </li>
-      </ul>
+    <PageSection
+      title="Trust, on one screen"
+      description="Trust is earned through consistent, reliable, and transparent interactions. Here are four principles at work in an ordinary request form."
+    >
+      <AnnotatedScreen
+        :notes="principles"
+        description="Step 2 of 3 of a Request access form. It asks for a work email, and for a phone number with the reason beside it. A note explains what happens next, and the form says the draft is saved."
+      >
+        <p class="text-md font-semibold text-ink-strong">Request access</p>
+        <p class="mb-5 text-ink-secondary">Step 2 of 3: your details</p>
+        <div class="flex flex-col gap-5">
+          <DemoPart :number="1">
+            <UiInput label="Work email" model-value="name@agency.example" />
+          </DemoPart>
+          <DemoPart :number="4">
+            <UiInput label="Phone number" hint="Only used to confirm it’s you." />
+          </DemoPart>
+          <DemoPart :number="2">
+            <UiCallout title="What happens next">Your manager gets an email to approve the request.</UiCallout>
+          </DemoPart>
+          <DemoPart :number="3">
+            <div class="flex flex-wrap items-center gap-3">
+              <UiButton variant="primary" icon="send">Send request</UiButton>
+              <UiButton icon="arrow-left">Back</UiButton>
+              <span class="text-xs text-ink-secondary">Draft saved</span>
+            </div>
+          </DemoPart>
+        </div>
+      </AnnotatedScreen>
     </PageSection>
 
-    <PageSection title="More foundations" description="The other principles the design system is built on." divided>
-      <div class="foundation-links">
-        <UiLinkRow v-for="page in otherFoundations" :key="page.to" :to="page.to" :title="page.title" :body="page.body" :spot="page.spot" />
-      </div>
-    </PageSection>
+    <MoreFoundations />
   </PageShell>
 </template>
 
 <script setup>
-import { PageHero, PageSection, PageShell, UiCard, UiLinkRow } from '../components/ui';
+import AnnotatedScreen from '../components/getting-started/AnnotatedScreen.vue';
+import DemoPart from '../components/getting-started/DemoPart.vue';
+import MoreFoundations from '../components/getting-started/MoreFoundations.vue';
+import { PageHeroPanel, PageSection, PageShell, UiButton, UiCallout, UiInput } from '../components/ui';
 
 const principles = [
   {
     title: 'Consistency',
-    icon: 'repeat',
     body: 'Consistent design patterns create familiarity and predictability. When users know what to expect, they feel more confident and trusting of your interface.',
+    here: 'the same field and button styles as every other form.',
   },
   {
     title: 'Transparency',
-    icon: 'eye',
-    body: 'Clear communication about actions, states, and outcomes builds trust. Users should always understand what\'s happening and what will happen next.',
+    body: 'Clear communication about actions, states, and outcomes builds trust. Users should always understand what’s happening and what will happen next.',
+    here: 'the next step is explained before you commit to it.',
   },
   {
     title: 'Reliability',
-    icon: 'badge-check',
     body: 'Interfaces that work consistently and handle errors gracefully demonstrate reliability. Users trust systems that they can depend on.',
+    here: 'your draft is saved, so an error won’t lose your work.',
   },
   {
     title: 'Security and privacy',
-    icon: 'lock',
     body: 'Visual indicators of security and clear privacy policies help users feel safe. Trust is built when users know their data and interactions are protected.',
+    here: 'the reason for asking sits beside the question.',
   },
 ];
-
-const otherFoundations = [
-  { title: 'Atomic design', to: '/getting-started/foundations/atomic-design', spot: 'site/atomic-design', body: 'Build interfaces from atoms up to full pages.' },
-  { title: 'Responsiveness', to: '/getting-started/foundations/responsiveness', spot: 'site/responsiveness', body: 'Adapt layouts to every device and screen size.' },
-  { title: 'Usability', to: '/getting-started/foundations/usability', spot: 'research/usability', body: 'Make interfaces easy to learn, efficient and satisfying.' },
-  { title: 'Writing and content', to: '/getting-started/foundations/writing-content', spot: 'site/writing-content', body: 'Write clear, concise copy that guides users.' },
-];
 </script>
-
-<style scoped>
-.foundation-grid {
-  @apply grid gap-4 sm:grid-cols-2;
-}
-.foundation-icon {
-  @apply inline-flex items-center justify-center w-10 h-10 mb-4 rounded-control bg-accent-subtle text-accent-text text-xl;
-}
-.foundation-links {
-  @apply grid gap-x-8 gap-y-4 sm:grid-cols-2;
-}
-</style>

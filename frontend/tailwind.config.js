@@ -41,6 +41,8 @@ export default {
           muted: tc('text-muted'),
           disabled: tc('text-disabled'),
           'on-accent': app('text-on-accent'),
+          // Text on an action fill; the style guide gives it its own value
+          'on-action': app('text-on-accent'),
           'on-inverse': tc('text-on-inverse'),
         },
         line: {
@@ -57,6 +59,9 @@ export default {
           hover: tc('fill-hover'),
           selected: tc('fill-selected'),
         },
+        // Buttons and step numbers, and links: the accent until the style guide splits the three
+        action: { DEFAULT: tc('accent'), hover: tc('accent-hover') },
+        link: { DEFAULT: tc('accent-text'), hover: tc('accent-text') },
         accent: {
           DEFAULT: tc('accent'),
           hover: tc('accent-hover'),
@@ -78,6 +83,10 @@ export default {
           6: tc('chart-6'),
           neutral: tc('chart-neutral'),
         },
+      },
+      fontSize: {
+        // Card titles
+        md: ['1rem', '1.5rem'],
       },
       fontFamily: {
         ui: tc('font-sans'),

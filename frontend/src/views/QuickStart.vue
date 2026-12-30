@@ -1,6 +1,6 @@
 <template>
   <PageShell>
-    <PageHero
+    <PageHeroPanel
       :back="{ to: '/getting-started', label: 'Getting started' }"
       title="Quick start"
       lead="Get up and running with the design system in minutes. Follow these steps to start building with our components, tokens, and patterns."
@@ -8,56 +8,43 @@
     />
 
     <PageSection title="Four steps to your first component">
-      <ol class="steps">
-        <li class="step">
-          <div class="step-content">
-            <h3 class="step-title">Install the design system</h3>
-            <p class="step-body">Install the design system package in your project using npm or Yarn.</p>
+      <ol>
+        <UiStep :number="1" title="Install the design system" body="Install the design system package in your project using npm or Yarn.">
+          <UiLink to="/getting-started/installation" arrow>Detailed installation guide</UiLink>
+          <template #aside>
             <UiTabs v-model="manager" :tabs="managers" label="Package manager">
               <template #npm><UiCodeBlock label="npm" code="npm install @design-system/core" /></template>
               <template #yarn><UiCodeBlock label="Yarn" code="yarn add @design-system/core" /></template>
             </UiTabs>
-            <p><UiLink to="/getting-started/installation" arrow>View the detailed installation guide</UiLink></p>
-          </div>
-        </li>
+          </template>
+        </UiStep>
 
-        <li class="step">
-          <div class="step-content">
-            <h3 class="step-title">Import components</h3>
-            <p class="step-body">Import the components and styles you need in your application.</p>
-            <UiCodeBlock label="JavaScript" :code="importCode" />
-          </div>
-        </li>
+        <UiStep :number="2" title="Import components" body="Import the components and styles you need in your application.">
+          <template #aside><UiCodeBlock label="Import (JavaScript)" :code="importCode" /></template>
+        </UiStep>
 
-        <li class="step">
-          <div class="step-content">
-            <h3 class="step-title">Start building</h3>
-            <p class="step-body">Use components in your application. Here's a simple example:</p>
+        <UiStep :number="3" title="Start building" body="Use components in your application. Here’s a simple example.">
+          <UiLink to="/components" arrow>Browse all components</UiLink>
+          <template #aside>
             <UiCodeBlock label="Template" :code="buildCode" />
-            <p><UiLink to="/components" arrow>Browse all components</UiLink></p>
-          </div>
-        </li>
+            <UiGridPanel>
+              <DemoScreen bare description="What you get: a primary button labelled “Click me”.">
+                <div class="flex justify-center"><UiButton variant="primary">Click me</UiButton></div>
+              </DemoScreen>
+            </UiGridPanel>
+          </template>
+        </UiStep>
 
-        <li class="step">
-          <div class="step-content">
-            <h3 class="step-title">Use design tokens</h3>
-            <p class="step-body">Access design tokens for colors, spacing, typography, and more in your styles.</p>
-            <UiCodeBlock label="JavaScript" :code="tokenCode" />
-            <p><UiLink to="/tokens" arrow>Explore design tokens</UiLink></p>
-          </div>
-        </li>
+        <UiStep :number="4" title="Use design tokens" body="Use design tokens for colors, spacing, typography, and more in your styles.">
+          <UiLink to="/tokens" arrow>Explore design tokens</UiLink>
+          <template #aside><UiCodeBlock label="Tokens (JavaScript)" :code="tokenCode" /></template>
+        </UiStep>
       </ol>
     </PageSection>
 
     <PageSection title="Next steps" divided>
-      <div class="grid md:grid-cols-2 gap-4">
-        <UiPanel v-for="group in nextSteps" :key="group.title" :title="group.title" heading-tag="h3">
-          <ul class="flex flex-col gap-1">
-            <li v-for="link in group.links" :key="link.to">
-              <UiLink :to="link.to" arrow>{{ link.label }}</UiLink>
-            </li>
-          </ul>
-        </UiPanel>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <UiCard v-for="item in nextSteps" :key="item.to" :to="item.to" :title="item.title" :spot="item.spot" compact>{{ item.body }}</UiCard>
       </div>
     </PageSection>
   </PageShell>
@@ -65,7 +52,8 @@
 
 <script setup>
 import { ref } from 'vue';
-import { PageHero, PageSection, PageShell, UiCodeBlock, UiLink, UiPanel, UiTabs } from '../components/ui';
+import DemoScreen from '../components/getting-started/DemoScreen.vue';
+import { PageHeroPanel, PageSection, PageShell, UiButton, UiCard, UiCodeBlock, UiGridPanel, UiLink, UiStep, UiTabs } from '../components/ui';
 
 const manager = ref('npm');
 const managers = [
@@ -84,51 +72,14 @@ const buildCode = `<Button variant="primary">
 const tokenCode = `import { tokens } from '@design-system/core';
 
 const styles = {
-  color: tokens.color.indigo[600],
+  color: tokens.color.primary,
   padding: tokens.spacing[4],
 };`;
 
 const nextSteps = [
-  {
-    title: 'Learn more',
-    links: [
-      { to: '/getting-started/principles', label: 'Design principles' },
-      { to: '/getting-started/best-practices', label: 'Best practices' },
-      { to: '/components', label: 'Component library' },
-    ],
-  },
-  {
-    title: 'Get help',
-    links: [
-      { to: '/getting-started/support', label: 'Support and help' },
-      { to: '/getting-started/resources', label: 'Resources' },
-      { to: '/getting-started/contribute', label: 'Contribute' },
-    ],
-  },
+  { title: 'Design principles', to: '/getting-started/principles', spot: 'principles/design-principles', body: 'Why the system works the way it does.' },
+  { title: 'Best practices', to: '/getting-started/best-practices', spot: 'site/best-practices', body: 'Habits that keep products consistent.' },
+  { title: 'Component library', to: '/components', spot: 'foundations/components', body: 'Everything you can import.' },
+  { title: 'Support', to: '/getting-started/support', spot: 'site/support', body: 'Answers and office hours.' },
 ];
 </script>
-
-<style scoped>
-/* Numbered steps down a rail */
-.steps {
-  @apply flex flex-col gap-10;
-  counter-reset: step;
-}
-.step {
-  @apply flex gap-5;
-  counter-increment: step;
-}
-.step::before {
-  @apply flex-none grid place-items-center w-10 h-10 rounded-pill bg-accent text-base font-semibold text-ink-on-accent;
-  content: counter(step);
-}
-.step-content {
-  @apply min-w-0 flex-1 flex flex-col gap-4;
-}
-.step-title {
-  @apply pt-1.5 text-xl font-semibold text-ink-strong;
-}
-.step-body {
-  @apply text-ink-secondary;
-}
-</style>

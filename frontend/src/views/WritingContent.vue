@@ -1,80 +1,76 @@
 <template>
   <PageShell>
-    <PageHero
+    <PageHeroPanel
       :back="{ to: '/getting-started', label: 'Getting started' }"
       title="Writing and content"
       lead="Clear, concise, and user-focused content is essential for great user experiences. Learn how to write effective copy that guides and supports users."
       spot="site/writing-content"
     />
 
-    <PageSection title="Content writing guidelines" description="Good content is clear, concise, and user-centered. Our content guidelines help you write copy that supports users and enhances their experience.">
-      <ul class="foundation-grid">
-        <li v-for="item in principles" :key="item.title">
-          <UiCard :title="item.title" class="h-full">
-            <template #media>
-              <span class="foundation-icon"><AppIcon :name="item.icon" /></span>
-            </template>
-            {{ item.body }}
-          </UiCard>
-        </li>
-      </ul>
-    </PageSection>
-
-    <PageSection title="More foundations" description="The other principles the design system is built on." divided>
-      <div class="foundation-links">
-        <UiLinkRow v-for="page in otherFoundations" :key="page.to" :to="page.to" :title="page.title" :body="page.body" :spot="page.spot" />
+    <PageSection title="Watch one message get better" description="The same notice, edited with all five guidelines.">
+      <div class="grid lg:grid-cols-2 items-start gap-6">
+        <UiGridPanel>
+          <EditedMessage :lines="lines">
+            <p class="mb-1 text-md font-semibold text-ink-strong">Change your password by Friday</p>
+            <p>Your password stops working on Friday. Sign in to choose a new one. For help, <span class="text-link underline underline-offset-4">read the password guide</span>.</p>
+          </EditedMessage>
+        </UiGridPanel>
+        <NumberedNotes :notes="guidelines" />
       </div>
     </PageSection>
+
+    <MoreFoundations />
+    <PageSources :sources="sources" />
   </PageShell>
 </template>
 
 <script setup>
-import { PageHero, PageSection, PageShell, UiCard, UiLinkRow } from '../components/ui';
+import EditedMessage from '../components/getting-started/EditedMessage.vue';
+import MoreFoundations from '../components/getting-started/MoreFoundations.vue';
+import NumberedNotes from '../components/getting-started/NumberedNotes.vue';
+import { PageHeroPanel, PageSection, PageShell, PageSources, UiGridPanel } from '../components/ui';
+import { SOURCES } from '../data/sources.js';
 
-const principles = [
+// In the order the page cites them
+const sources = [SOURCES.plainLanguage, SOURCES.linkPurpose];
+
+// Each edit carries the number of the guideline behind it
+const lines = [
+  [{ from: 'Notice of credential expiry', to: 'Change your password by Friday', note: 4 }],
+  [
+    { from: 'The user’s', to: 'Your', note: 2 },
+    { text: ' password ' },
+    { from: 'will be subject to deactivation upon expiry of the current period', to: 'stops working on Friday', note: 1 },
+    { text: '. ' },
+    { from: 'Log on', to: 'Sign in', note: 3 },
+    { text: ' to choose a new one. For help, ' },
+    { from: 'click here', to: 'read the password guide', note: 5 },
+    { text: '.' },
+  ],
+];
+
+const guidelines = [
   {
     title: 'Clarity and simplicity',
-    icon: 'message-square-text',
-    body: 'Use plain language and avoid jargon. Write in a way that\'s easy to understand, using short sentences and clear structure. Users should never have to guess what you mean.',
+    cite: 1,
+    body: 'Use plain language and avoid jargon. Write in a way that’s easy to understand, using short sentences and clear structure. Users should never have to guess what you mean.',
   },
   {
     title: 'User-centered language',
-    icon: 'user',
-    body: 'Write from the user\'s perspective. Use "you" and "your" to speak directly to users. Focus on what users can do and what benefits they\'ll receive.',
+    body: 'Write from the user’s perspective. Use “you” and “your” to speak directly to users. Focus on what users can do and what benefits they’ll receive.',
   },
   {
     title: 'Consistency',
-    icon: 'spell-check',
     body: 'Maintain consistent terminology, tone, and style throughout your interface. Consistency in language helps users build understanding and trust.',
   },
   {
     title: 'Action-oriented',
-    icon: 'mouse-pointer-click',
     body: 'Use active voice and action verbs. Button labels and calls-to-action should clearly indicate what will happen when users interact with them.',
   },
   {
     title: 'Accessibility in content',
-    icon: 'accessibility',
-    body: 'Write content that\'s accessible to all users. Use descriptive link text, provide alt text for images, and ensure content is readable by screen readers.',
+    cite: 2,
+    body: 'Write content that’s accessible to all users. Use descriptive link text, provide alt text for images, and ensure content is readable by screen readers.',
   },
 ];
-
-const otherFoundations = [
-  { title: 'Atomic design', to: '/getting-started/foundations/atomic-design', spot: 'site/atomic-design', body: 'Build interfaces from atoms up to full pages.' },
-  { title: 'Building trust', to: '/getting-started/foundations/building-trust', spot: 'site/building-trust', body: 'Earn trust with consistent, clear, reliable interactions.' },
-  { title: 'Responsiveness', to: '/getting-started/foundations/responsiveness', spot: 'site/responsiveness', body: 'Adapt layouts to every device and screen size.' },
-  { title: 'Usability', to: '/getting-started/foundations/usability', spot: 'research/usability', body: 'Make interfaces easy to learn, efficient and satisfying.' },
-];
 </script>
-
-<style scoped>
-.foundation-grid {
-  @apply grid gap-4 sm:grid-cols-2 lg:grid-cols-3;
-}
-.foundation-icon {
-  @apply inline-flex items-center justify-center w-10 h-10 mb-4 rounded-control bg-accent-subtle text-accent-text text-xl;
-}
-.foundation-links {
-  @apply grid gap-x-8 gap-y-4 sm:grid-cols-2;
-}
-</style>
