@@ -1,0 +1,70 @@
+/*
+ * The frame around a guideline page (one with a ::: hero): the column, the side
+ * nav, headings and text, and the end of the page. Sizes are the ones in the
+ * design-site-elevation layouts (artboards ExContrast, ExEmpty and ExTabs).
+ */
+
+.VPDoc:has(.doc-hero) {
+  /* One cut of the typeface at every size, as in the layouts */
+  font-optical-sizing: none;
+  -webkit-font-smoothing: auto;
+  -moz-osx-font-smoothing: auto;
+  .doc-hero { margin: 28px 0; line-height: normal; }
+  .doc-hero__eyebrow { letter-spacing: 0.02em; }
+  .doc-hero__title { margin-top: 12px; }
+  .doc-hero__meta { gap: 8px; }
+  .doc-hero__spot { width: 190px; height: 190px; }
+  .content-container.content-container { max-width: 760px; }
+
+  @media (min-width: 1280px) {
+    &.VPDoc { padding: 33px 48px 96px; }
+    .container { gap: 56px; }
+    > .container > .content { flex: 1; min-width: 0; max-width: 760px; padding: 0; }
+    > .container > .aside { flex: none; width: 220px; padding: 0; }
+    /* 52px down, level with the hero, and 24px under the header once the page scrolls */
+    .aside-container { position: sticky; top: calc(var(--vp-nav-height) - 28px); width: 220px; height: auto; max-height: calc(100vh - var(--vp-nav-height) + 28px); padding-top: 52px; }
+    .aside-content { min-height: 0; padding-bottom: 32px; }
+    .aside-curtain { display: none; }
+  }
+
+  /* On this page */
+  .VPDocAsideOutline {
+    .content { padding: 0; border: 0; font-weight: 400; }
+    .outline-marker { display: none; }
+    .outline-title { font-size: 12px; line-height: normal; color: var(--tc-text-muted); }
+    .VPDocOutlineItem.root { margin-top: 12px; border-left: 2px solid var(--app-border); }
+    .outline-link { padding: 6px 12px; font-size: 14px; line-height: normal; color: var(--tc-text-secondary); white-space: normal; transition: none; }
+    .outline-link:hover { color: var(--tc-text-strong); }
+    .outline-link:focus-visible { outline: 2px solid var(--tc-focus-ring); outline-offset: -2px; }
+    /* The section being read. Above the first heading, that's the first one */
+    :is(.outline-link.active, .root:not(:has(.active)) > li:first-child > .outline-link) { margin-left: -2px; border-left: 2px solid var(--tc-accent); font-weight: 600; color: var(--app-link); }
+  }
+
+  /* Headings, text and the space between blocks */
+  .vp-doc > div {
+    > h2 { margin: 36px 0 14px; padding-top: 24px; border-top: 1px solid var(--app-border); font-size: 24px; line-height: normal; letter-spacing: -0.02em; color: var(--tc-text-strong); }
+    > h3 { margin: 28px 0 8px; font-size: 18px; line-height: normal; color: var(--tc-text-strong); }
+    > p { margin: 0 0 16px; line-height: 1.65; color: var(--tc-text-secondary); }
+    > :is(ul, ol):not([class]) { color: var(--tc-text-secondary); line-height: 1.65; }
+    > .md-block, > .md-demo, > table, > div[class*='language-'] { margin: 0; }
+    > :is(.md-block, .md-demo, table, div[class*='language-']) + :is(.md-block, .md-demo, table, div[class*='language-']) { margin-top: 28px; }
+    > :is(.md-block, .md-demo, table, div[class*='language-']) + p { margin-top: 16px; }
+  }
+  .vp-doc a:not([class]) { font-weight: 400; }
+  .vp-doc :is(p, li, td, th, h3, dd, label > span):not(.md-typescale li) > code { padding: 1px 5px; border-radius: 4px; background: var(--tc-fill-default); font-family: var(--tc-font-mono); font-size: 13px; color: inherit; }
+  .vp-doc div[class*='language-'] { border-radius: var(--app-radius-xl); }
+  .vp-doc div[class*='language-'] pre { padding: 16px 0; }
+  .vp-doc div[class*='language-'] code { padding: 0 18px; font-family: var(--tc-font-mono); font-size: 13px; line-height: 1.7; }
+
+  /* Keep going: the previous and next page */
+  .VPDocFooter { margin-top: 56px; }
+  .doc-keep-going { margin: 0; font-size: 13px; line-height: normal; font-weight: 600; color: var(--tc-text-muted); }
+  .prev-next { gap: 16px; margin-top: 12px; padding: 0; border: 0; }
+  .pager-link { padding: 18px 20px; border-color: var(--app-border); border-radius: var(--app-radius-xl); }
+  .pager-link:hover { border-color: var(--tc-border-strong); }
+  .pager-link:focus-visible { outline: 2px solid var(--tc-focus-ring); outline-offset: 2px; }
+  .pager-link.next { background: var(--tc-accent-subtle); }
+  .pager-link .desc { font-size: 13px; line-height: normal; font-weight: 400; color: var(--tc-text-muted); }
+  .pager-link.next .desc { color: var(--app-link); }
+  .pager-link .title { margin-top: 4px; font-size: 20px; line-height: normal; font-weight: 600; color: var(--tc-text-strong); }
+}

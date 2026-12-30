@@ -72,3 +72,10 @@ html:has(iframe) body aside,
 html:has(iframe) body nav[class*="VP"] {
   display: none !important;
 }
+
+/* The site title and menu button fit side by side at 320px, so the page never scrolls sideways */
+@media (max-width: 359px) {
+  .VPNavBarTitle .title {
+    font-size: 14px;
+  }
+}

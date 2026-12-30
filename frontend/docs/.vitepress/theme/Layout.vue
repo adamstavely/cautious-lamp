@@ -2,8 +2,14 @@
 import { useData, Content } from 'vitepress'
 import DefaultTheme from 'vitepress/theme'
 import { onMounted, onBeforeUnmount, ref } from 'vue'
+import { useDesignBlocks } from './design-blocks/install.js'
+import DocHero from './design-blocks/DocHero.vue'
+import DocRelated from './design-blocks/DocRelated.vue'
+import DocBreadcrumbs from './design-blocks/DocBreadcrumbs.vue'
+import DocFeedback from './design-blocks/DocFeedback.vue'
 
 const { Layout: DefaultLayout } = DefaultTheme
+useDesignBlocks()
 const { frontmatter } = useData()
 
 // Use ref for embedded check to ensure reactivity
@@ -193,7 +199,12 @@ onMounted(() => {
 </script>
 
 <template>
-  <DefaultLayout v-if="!isEmbedded" />
+  <DefaultLayout v-if="!isEmbedded">
+    <template #doc-before><DocBreadcrumbs /><DocHero /></template>
+    <template #doc-footer-before><p v-if="frontmatter.hero" class="doc-keep-going">Keep going</p></template>
+    <template #doc-after><DocFeedback /></template>
+    <template #aside-outline-after><DocRelated /></template>
+  </DefaultLayout>
   <div v-else class="vp-embedded-content">
     <Content />
   </div>

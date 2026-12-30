@@ -1,60 +1,96 @@
-# Spacing
+::: hero
+eyebrow: Foundations
+title: Spacing
+description: Spacing uses steps of 4px, with a few half steps for the inside of small controls.
+spot: foundations/spacing
+reading-time: auto
+:::
 
-Our spacing system uses a consistent scale based on 4px increments for harmonious layouts.
+## Spacing on a real card
 
-## Spacing Scale
+The blue areas are space. Every one is a step on the scale.
 
-- **0**: 0px
-- **1**: 4px
-- **2**: 8px
-- **3**: 12px
-- **4**: 16px
-- **5**: 20px
-- **6**: 24px
-- **8**: 32px
-- **10**: 40px
-- **12**: 48px
-- **16**: 64px
-- **20**: 80px
-- **24**: 96px
+::: annotated side A share dialog with its spacing shown
+<SpaceCard />
 
-## Usage Guidelines
+- 4px: Between a label and its hint
+- 8px: Between buttons
+- 12px: The sides of a field
+- 20px: Inside a card, panel or dialog
+- 24px: Between groups in a section
+:::
 
-### Padding
+## The whole scale
 
-Use padding for internal spacing within components:
-
-```css
-.card {
-  padding: 1rem; /* 16px */
-}
+```space-scale
+1 | 4 | Between a label and its hint
+2 | 8 | Between an icon and text, between buttons
+3 | 12 | The sides of a button or field
+4 | 16 | Between cards, inside a small card
+5 | 20 | Inside a card, panel or dialog
+6 | 24 | Between groups in a section
+8 | 32 | Between small sections
+12 | 48 | Between page sections
 ```
 
-### Margin
+Half steps (6px, 10px, 14px) are for controls, table cells and pills.
 
-Use margin for external spacing between elements:
+## Control sizes
 
-```css
-.section {
-  margin-bottom: 2rem; /* 32px */
-}
+Heights stay the same everywhere, so controls line up in a row.
+
+<ControlSizes />
+
+## Corners
+
+Small things get small corners. Enlarged to show the curve.
+
+```corners
+6px | Buttons and other small controls
+8px | Fields, segmented controls
+9px | Icon tiles, callouts
+12px | Cards, panels, dialogs
+Fully round | Status pills, avatars
 ```
 
-### Gaps
+## Group by distance
 
-Use gap for spacing in flex and grid layouts:
+::: do
+<FieldPair />
+
+Keep things that belong together closer than things that don't.
+:::
+::: dont
+<FieldPair even />
+
+Space everything evenly. It's hard to tell which label goes with which field.
+:::
+
+::: cards 3
+### Group by distance
+Things that belong together sit closer than things that don't.
+
+### Space the container
+Use `gap` on the container instead of margins on each child.
+
+### Stay on the scale
+Use steps from the scale. If nothing fits, ask before adding one.
+:::
+
+## In code
+
+Put `gap` on the container, so children need no margins.
 
 ```css
-.container {
+.toolbar {
   display: flex;
-  gap: 1rem; /* 16px */
+  gap: 0.5rem; /* 8px */
 }
 ```
 
-## Best Practices
-
-- Use consistent spacing values from the scale
-- Maintain visual rhythm throughout layouts
-- Consider responsive spacing adjustments
-- Use larger spacing for major sections
-
+::: related aside
+- [CSS grid layout](/guidelines/css-grid-layout) {guidelines/css-grid-layout}: Line up pages and panels.
+- [Typography](/typography)
+- [Shadows](/shadows)
+- [Responsiveness](app:/getting-started/foundations/responsiveness) {site/responsiveness}: Layouts that work at every size.
+:::

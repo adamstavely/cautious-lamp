@@ -1,11 +1,18 @@
 import DefaultTheme from 'vitepress/theme'
 import Layout from './Layout.vue'
+import '../../../src/styles/tokens.css'
 import './custom.css'
+import { installDesignBlocks } from './design-blocks/install.js'
+// Kit components that pages' previews may use. AppIcon is global in the app, and the kit relies on it
+import AppIcon from '../../../src/components/ui/AppIcon.vue'
+import UiButton from '../../../src/components/ui/UiButton.vue'
 
 export default {
   extends: DefaultTheme,
   Layout,
   enhanceApp({ app, router }) {
+    // Before the browser-only code below: pages are also rendered at build time
+    installDesignBlocks(app, { AppIcon, UiButton })
     if (typeof window === 'undefined') return;
     
     // Check if embedded

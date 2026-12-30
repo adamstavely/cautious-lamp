@@ -1,5 +1,14 @@
 import { fileURLToPath } from 'node:url'
 import { defineConfig } from 'vitepress'
+import codeTheme from './design-blocks/code-theme.js'
+import { designBlocks } from './design-blocks/plugin.js'
+import { pagesFrom } from './design-blocks/pages.js'
+import glossary from './glossary.js'
+
+const base = '/guidelines/'
+// The app that app:/ links open: the same address when deployed, its own port in development
+const appUrl = process.env.DOCS_APP_URL ?? (process.argv.includes('dev') ? 'http://localhost:5174' : '')
+const docsDir = fileURLToPath(new URL('..', import.meta.url))
 
 // The pages' illustrations live in the app's public/svgs, which the app serves too
 const sharedSvgs = fileURLToPath(new URL('../../public/svgs/', import.meta.url))
@@ -7,7 +16,21 @@ const sharedSvgs = fileURLToPath(new URL('../../public/svgs/', import.meta.url))
 export default defineConfig({
   title: 'Design System Guidelines',
   description: 'Design guidelines, best practices, and usage documentation',
-  base: '/guidelines/',
+  base,
+
+  // Markdown blocks (::: hero, ::: do, ```tokens…): see design-blocks/plugin.js
+  markdown: {
+    theme: codeTheme,
+    config: (md) => {
+      md.use(designBlocks, {
+        base,
+        appUrl,
+        glossary,
+        resolvePage: pagesFrom(docsDir, { base }),
+      })
+    },
+  },
+
   // The folder's own README is for contributors, not a page of the site
   srcExclude: ['README.md'],
   
@@ -35,6 +58,11 @@ export default defineConfig({
   },
   
   themeConfig: {
+    // For DocBreadcrumbs and DocFeedback
+    appUrl,
+    editUrl: 'https://github.com/adamstavely/cautious-lamp/edit/main/frontend/docs/',
+    docFooter: { prev: '<span aria-hidden="true">←</span> Previous', next: 'Next <span aria-hidden="true">→</span>' },
+
     // Disable VitePress default appearance toggle - we'll handle it ourselves
     appearance: false,
     
@@ -51,7 +79,7 @@ export default defineConfig({
       {
         text: 'Getting Started',
         items: [
-          { text: 'Introduction', link: '/' },
+          { text: 'Overview', link: '/' },
           { text: 'Design Principles', link: '/principles' }
         ]
       },
@@ -61,7 +89,8 @@ export default defineConfig({
           { text: 'Colors', link: '/colors' },
           { text: 'Typography', link: '/typography' },
           { text: 'Spacing', link: '/spacing' },
-          { text: 'Shadows', link: '/shadows' }
+          { text: 'Shadows', link: '/shadows' },
+          { text: 'Accessibility', link: '/accessibility' }
         ]
       },
       {
@@ -108,6 +137,8 @@ export default defineConfig({
       {
         text: 'Guidelines',
         items: [
+          { text: 'Voice and tone', link: '/voice-and-tone' },
+          { text: 'Terminal UI', link: '/tui-guidance' },
           { text: 'Color Contrast', link: '/guidelines/color-contrast' },
           { text: 'Content Organization Navigation', link: '/guidelines/content-organization-navigation' },
           { text: 'CSS Grid Layout', link: '/guidelines/css-grid-layout' },
